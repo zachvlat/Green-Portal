@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T18:50:09.495Z",
+  "generatedAt": "2026-12-26T22:46:15.295Z",
   "generator": "scripts/build-news.mjs",
   "notice": "Generated file. Do not edit by hand; run the build:news npm script to refresh.",
   "sources": [
@@ -21,7 +21,7 @@
       "id": "athletiko",
       "name": "Athletiko",
       "url": "https://www.athletiko.gr",
-      "items": 8,
+      "items": 6,
       "ok": true
     },
     {
@@ -41,13 +41,31 @@
   ],
   "items": [
     {
-      "id": "e6ea6206994fccc5",
+      "id": "c0fd048b113c3a5e",
+      "sourceId": "athletiko",
+      "title": "Ο Σίριλ Ντέσερς γύρισε απ’ το «σκοτάδι» για να φωτίσει με γκολ τον δρόμο του Παναθηναϊκού",
+      "summary": "Υπάρχουν αρκετοί τρόποι για να αξιολογήσει κανείς την έως τώρα παρουσία του Σίριλ Ντέσερς στον εφετινό Παναθηναϊκό. Ο πιο «εύκολος» είναι να σταθεί ...",
+      "url": "https://www.athletiko.gr/o-siril-ntesers-ghyrise-ap-to-skotadi-ghia-na-fotisei-me-ghkol-to-dromo-toy-panathinaikou-124606",
+      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/5513025.jpg?crop=2048,1152,0,41",
+      "publishedAt": "2026-12-26T21:42:00.000Z"
+    },
+    {
+      "id": "e551a871576efa4f",
+      "sourceId": "gazzetta",
+      "title": "Ολυμπιακός, Παναθηναϊκός: Σε τροχιά “back to back” και ο «Ζοτς» που κρατάει χαμηλά τα… ντεσιμπέλ της κριτικής!",
+      "summary": "Εβδομήντα δύο ώρες πριν την έναρξη του 2ου γύρου στην Euroleague, o Αντώνης Καλκαβούρας επιχειρεί τον απολογισμό του πρώτου μισού στην εφετινή σεζόν και προβλέπει πράσινες εσωτερικές αλλαγές και προσθήκες.",
+      "url": "https://www.gazzetta.gr/basketball/euroleague/2598334/olympiakos-panathinaikos-se-trohia-back-back-kai-o-zots-poy-krataei",
+      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/5492755_1.jpg?itok=_z2kwLOb",
+      "publishedAt": "2026-12-26T20:30:20.000Z"
+    },
+    {
+      "id": "d017e746ead55351",
       "sourceId": "sdna",
-      "title": "Νέο εντυπωσιακό video από τον Βοτανικό: Οι εργασίες από το εσωτερικό!",
-      "summary": "Η ΠΑΕ Παναθηναϊκός δημοσίευσε στα social media ένα νέο βίντεο από τις εργασίες του Βοτανικού μέσα από το γήπεδο.",
-      "url": "https://www.sdna.gr/podosfairo/1500410_neo-entyposiako-video-apo-ton-botaniko-oi-ergasies-apo-esoteriko",
-      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/vot.jpg?itok=Iv7OT9Ac",
-      "publishedAt": "2026-12-26T18:11:10.000Z"
+      "title": "Ο κύκλος της ζωής",
+      "summary": "Ήταν Δεκέμβριος του 2019. Ο Παναθηναϊκός έφτανε πολύ κοντά στη νίκη κόντρα στον Ολυμπιακό αλλά τελικά ηττήθηκε στο τάι μπρέικ. Μπορεί εκείνο το βράδυ...",
+      "url": "https://www.sdna.gr/bolei/1500416_o-kyklos-tis-zois",
+      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/Volley%20Purple.png?itok=qGwsE5tx",
+      "publishedAt": "2026-12-26T19:35:56.000Z"
     },
     {
       "id": "8ff647306b194b5c",
@@ -57,6 +75,15 @@
       "url": "https://www.gazzetta.gr/football/superleague/2598308/panathinaikos-i-thea-mesa-apo-ton-botaniko",
       "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/votanikos.jpg?itok=zXxOwrQa",
       "publishedAt": "2026-12-26T17:32:48.000Z"
+    },
+    {
+      "id": "b8f969c9766739bb",
+      "sourceId": "monobala",
+      "title": "Παναθηναϊκός: Νέες εικόνες από τις εργασίες στον Βοτανικό (video)",
+      "summary": "Προχωρούν τα έργα στη νέα έδρα του «τριφυλλιού»",
+      "url": "https://monobala.gr/panathinaikos-nees-eikones-apo-tis-ergasies-ston-votaniko-video/",
+      "imageUrl": "https://monobala.gr/wp-content/uploads/2026/12/votaniks.jpg",
+      "publishedAt": "2026-12-26T17:29:15.000Z"
     },
     {
       "id": "489a9fdda801f18e",
@@ -131,15 +158,6 @@
       "publishedAt": "2026-12-26T13:11:19.000Z"
     },
     {
-      "id": "98ad0aca63aff45f",
-      "sourceId": "athletiko",
-      "title": "Χωρίς Χέιζ-Ντέιβις και Γιαμπουσέλε ο Παναθηναϊκός στο παιχνίδι με τον ΠΑΟΚ",
-      "summary": "Ο Παναθηναϊκός ετοιμάζεται για ένα ακόμα απαιτητικό παιχνίδι, αυτή τη φορά στο πλαίσιο της 12ης αγωνιστικής της Stoiximan GBL, με αντίπαλο τον ΠΑΟΚ ...",
-      "url": "https://www.athletiko.gr/choris-cheiz-nteivis-kai-giampoysele-o-panathinaikos-sto-paichnidi-me-ton-paok-124893",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/5362842.jpg?crop=2048,1152,0,0",
-      "publishedAt": "2026-12-26T12:45:00.000Z"
-    },
-    {
       "id": "b8f50c54c350a6d5",
       "sourceId": "gazzetta",
       "title": "Μερκεζεφέντι - Φενέρμπαχτσε 74-98: Έκανε τη δουλειά πριν τον Παναθηναϊκό",
@@ -149,15 +167,6 @@
       "publishedAt": "2026-12-26T12:37:41.000Z"
     },
     {
-      "id": "0806db1d0ef9d355",
-      "sourceId": "athletiko",
-      "title": "Ανετη νίκη της Φενέρ στην τουρκική Λίγκα πριν το ματς με τον Παναθηναϊκό",
-      "summary": "Η Φενέρμπαχτσε δεν συνάντησε ιδιαίτερες δυσκολίες απέναντι στη Μερκεζεφέντι, επικρατώντας με 98-74 εκτός έδρας για το τουρκικό πρωτάθλημα. Κορυφαίος ...",
-      "url": "https://www.athletiko.gr/aneti-niki-tis-fener-stin-toyrkiki-ligka-prin-to-mats-me-ton-panathinaiko-124891",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/48/gettyimages-2304240869.jpg?crop=2048,1152,0,0",
-      "publishedAt": "2026-12-26T12:30:00.000Z"
-    },
-    {
       "id": "5ebc6c41c145ec99",
       "sourceId": "gazzetta",
       "title": "Παναθηναϊκός: Χωρίς Γιαμπουσέλε και Χέιζ-Ντέιβις στην Πυλαία για τον ΠΑΟΚ",
@@ -165,15 +174,6 @@
       "url": "https://www.gazzetta.gr/basketball/euroleague/2598241/panathinaikos-horis-giampoysele-kai-heiz-nteibis-stin-pylaia-gia-ton",
       "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/hayes_davis_intime_7.jpg?itok=Ln2ujLir",
       "publishedAt": "2026-12-26T12:12:46.000Z"
-    },
-    {
-      "id": "0053f8d8b052e77d",
-      "sourceId": "athletiko",
-      "title": "Ο Γιάγκουσιτς «πάνω» από Μόντριτς, Κόβατσιτς και Μάγερ - Το στατιστικό που εντυπωσιάζει",
-      "summary": "Ένας από τους ποδοσφαιριστές του Παναθηναϊκού που παρουσιάζουν μεγάλο ενδιαφέρον ως προς την προοπτική εξέλιξής τους στα χέρια του Τζέικομπ Νίστρουπ ...",
-      "url": "https://www.athletiko.gr/o-giagkoysits-pano-apo-montrits-kovatsits-kai-mager-to-statistiko-poy-entyposiazei-124721",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/47/7176764.jpg?crop=2048,1152,0,108",
-      "publishedAt": "2026-12-26T11:20:00.000Z"
     },
     {
       "id": "00d0e45f16456a8a",
@@ -626,15 +626,6 @@
       "publishedAt": "2026-12-23T18:35:00.000Z"
     },
     {
-      "id": "50efd1c43cc5db81",
-      "sourceId": "gazzetta",
-      "title": "Πασκουάλ: «Σημαντική νίκη αν σκεφτεί κανείς την ποιότητα του Παναθηναϊκού»",
-      "summary": "Ο Τσάβι Πασκουάλ έκανε το δικό του σχόλιο μετά τη νίκη της Ντουμπάι BC επί του Παναθηναϊκού.",
-      "url": "https://www.gazzetta.gr/basketball/euroleague/2597786/paskoyal-simantiki-niki-skeftei-kaneis-tin-poiotita-toy-panathinaikoy",
-      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/pasqual-eurokinissi_1.jpg?itok=nfw16hp-",
-      "publishedAt": "2026-12-23T18:29:31.000Z"
-    },
-    {
       "id": "8f749577a8fe64d7",
       "sourceId": "monobala",
       "title": "Η ΔΕΑΒ κάλεσε σε ακρόαση Παναθηναϊκό και Ηρακλή",
@@ -741,15 +732,6 @@
       "url": "https://monobala.gr/o-panathinaikos-kerdizei-kai-oi-alloi-tsitsirizontai/",
       "imageUrl": "https://monobala.gr/wp-content/uploads/2026/12/5513463.jpg",
       "publishedAt": "2026-12-21T21:12:06.000Z"
-    },
-    {
-      "id": "6d6adf97d8409626",
-      "sourceId": "monobala",
-      "title": "Παναθηναϊκός: Νέα τιμητική διάκριση για τον Γιάγκουσιτς στην Κροατία",
-      "summary": "Ο Κροάτης μεσοεπιθετικός παρέλαβε το βραβείο του κορυφαίου νεαρού ποδοσφαιριστή του πρωταθλήματος για τη σεζόν 2025-26",
-      "url": "https://monobala.gr/panathinaikos-nea-timitiki-diakrisi-gia-ton-giagkousits-stin-kroatia/",
-      "imageUrl": "https://monobala.gr/wp-content/uploads/2026/12/jagusic.jpg",
-      "publishedAt": "2026-12-21T20:00:37.000Z"
     }
   ]
 }
