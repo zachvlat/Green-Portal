@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T20:00:30.280Z",
+  "generatedAt": "2026-12-27T23:48:28.187Z",
   "generator": "scripts/build-news.mjs",
   "notice": "Generated file. Do not edit by hand; run the build:news npm script to refresh.",
   "sources": [
@@ -7,14 +7,14 @@
       "id": "gazzetta",
       "name": "Gazzetta",
       "url": "https://www.gazzetta.gr",
-      "items": 42,
+      "items": 44,
       "ok": true
     },
     {
       "id": "sdna",
       "name": "SDNA",
       "url": "https://www.sdna.gr",
-      "items": 4,
+      "items": 2,
       "ok": true
     },
     {
@@ -28,7 +28,7 @@
       "id": "monobala",
       "name": "Monobala",
       "url": "https://monobala.gr",
-      "items": 34,
+      "items": 36,
       "ok": true
     },
     {
@@ -41,22 +41,76 @@
   ],
   "items": [
     {
-      "id": "0cd6ca4cf35c99a3",
+      "id": "bdc0a3ed501d98fb",
       "sourceId": "sdna",
-      "title": "Νοκ - άουτ Γιαμπουσέλε και Χέις-Ντέιβις με Φενέρμπαχτσε",
-      "summary": "Οι δύο φόργουορντ του Παναθηναϊκού δε θα δώσουν το παρών στο παιχνίδι της Τρίτης στην Πόλη κόντρα στη Φενέρμπαχτσε.",
-      "url": "https://www.sdna.gr/mpasket/1500610_nok-aoyt-giampoysele-kai-heis-nteibis-me-fenermpahtse",
-      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/5454188.jpg?itok=kzo6j2Dq",
-      "publishedAt": "2026-12-27T19:49:22.000Z"
+      "title": "Η εφευρετικότητα στον Ναν συνεχίζεται, ο Παναθηναϊκός «μίλησε»",
+      "summary": "Πάλι μηδέν. Ο Κέντρικ Ναν τελείωσε άλλο ένα ματς χωρίς να εκτελέσει ούτε μία βολή. Δεκαπέντε σουτ, 22 πόντοι, η μπάλα μόνιμα στα χέρια του, όλη η...",
+      "url": "https://www.sdna.gr/mpasket/1500622_i-efeyretikotita-ston-nan-synehizetai-o-panathinaikos-milise",
+      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/5521166.jpg?itok=Kp8yaSq-",
+      "publishedAt": "2026-12-27T21:50:00.000Z"
     },
     {
-      "id": "1d4a715166a59d21",
+      "id": "eb5f2570929aaf94",
+      "sourceId": "athletiko",
+      "title": "Τι ισχύει για Παναθηναϊκό και Ασπρίγια - Τα δεδομένα της υπόθεσης",
+      "summary": "Με τη χειμερινή μεταγραφική περίοδο να βρίσκεται προ των πυλών και την απόκτηση (τουλάχιστον) ενός εξτρέμ να αποτελεί μία από τις βασικές ...",
+      "url": "https://www.athletiko.gr/ti-ischyei-gia-panathinaiko-kai-asprigia-ta-dedomena-tis-ypothesis-125127",
+      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/imago1070175366h.jpg?crop=2048,1152,0,48",
+      "publishedAt": "2026-12-27T21:24:00.000Z"
+    },
+    {
+      "id": "f65c419e2550c4f7",
+      "sourceId": "monobala",
+      "title": "Παναθηναϊκός: Σενάρια από το εξωτερικό για Ασπρίγια",
+      "summary": "Ο Παναθηναϊκός συνδέεται με τον Γιασέρ Ασπρίγια σύμφωνα με ξένα δημοσιεύματα",
+      "url": "https://monobala.gr/panathinaikos-senaria-apo-to-exoteriko-gia-asprigia/",
+      "imageUrl": "https://monobala.gr/wp-content/uploads/2026/12/IMG_4484.jpeg",
+      "publishedAt": "2026-12-27T21:17:36.000Z"
+    },
+    {
+      "id": "b0f3a017ad8fd5bb",
       "sourceId": "sdna",
-      "title": "Βαθμολογία: Πρώτος με δύο νίκες διαφορά ο Παναθηναϊκός - Σε θέση υποβιβασμού η ΑΕΚ!",
-      "summary": "Ο Παναθηναϊκός ήταν ο μεγάλος νικητής στο ντέρμπι κορυφής, περνώντας από το Παλατάκι με το 76-75 επί του ΠΑΟΚ.",
-      "url": "https://www.sdna.gr/mpasket/1500585_bathmologia-protos-me-dyo-nikes-diafora-o-panathinaikos-se-thesi-ypobibasmoy-i-aek",
-      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/5520935.jpg?itok=uth34zF4",
-      "publishedAt": "2026-12-27T19:38:09.000Z"
+      "title": "Το...χαρτάκι του Νίστρουπ για τον Γενάρη",
+      "summary": "Η νο1 μεταγραφική προτεραιότητα του Παναθηναϊκού...",
+      "url": "https://www.sdna.gr/podosfairo/1500507_tohartaki-toy-nistroyp-gia-ton-genari",
+      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/nistroupa.png?itok=CWcucABC",
+      "publishedAt": "2026-12-27T21:05:13.000Z"
+    },
+    {
+      "id": "db3d10bd173a1390",
+      "sourceId": "monobala",
+      "title": "Παναθηναϊκός: Αυτά είναι τα χαρακτηριστικά των μεταγραφικών στόχων",
+      "summary": "Τέλειωσε το πρωτάθλημα για το 2026, μπήκαμε στη διακοπή και τώρα ο Παναθηναϊκός βγαίνει φουλ στην αγορά για μεταγραφικό σαφάρι",
+      "url": "https://monobala.gr/panathinaikos-afta-einai-ta-charaktiristika-ton-metagrafikon-stochon/",
+      "imageUrl": "https://monobala.gr/wp-content/uploads/2026/11/%CE%BD%CE%B9%CF%83%CF%84%CF%81%CE%BF%CF%85%CF%80-%CE%BA%CE%BF%CF%84%CF%83%CE%BF%CE%BB%CE%B7%CF%82.jpg",
+      "publishedAt": "2026-12-27T21:00:25.000Z"
+    },
+    {
+      "id": "4bf9b43dce30a6e6",
+      "sourceId": "gazzetta",
+      "title": "Παναθηναϊκός: «Σε διαπραγματεύσεις για τον Ασπρίγια, ζητάει 12 εκατ. ευρώ η Τζιρόνα», γράφουν στην Ισπανία",
+      "summary": "Δημοσίευμα από την Ισπανία υποστηρίζει πως ο Παναθηναϊκός βρίσκεται σε διαπραγματεύσεις με την Τζιρόνα για τη μεταγραφή του διεθνή Κολομβιανού εξτρέμ, Γιασέρ Ασπρίγια.",
+      "url": "https://www.gazzetta.gr/football/superleague/2598545/panathinaikos-se-diapragmateyseis-gia-ton-asprigia-zitaei-12-ekat-eyro",
+      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/asprilla.jpg?itok=dqLklBjy",
+      "publishedAt": "2026-12-27T20:40:49.000Z"
+    },
+    {
+      "id": "f326641e2c2787c2",
+      "sourceId": "athletiko",
+      "title": "Ο Παναθηναϊκός σε διαπραγματεύσεις με την Χιρόνα για τον Ασπρίγια, σύμφωνα με τους Ισπανούς",
+      "summary": "Το όνομα του Γιασέρ Ασπρίγια συνδέουν με τον Παναθηναϊκό δημοσιεύματα από την Ισπανία, υποστηρίζοντας πως οι «πράσινοι» βρίσκονται ήδη σε ...",
+      "url": "https://www.athletiko.gr/o-panathinaikos-se-diapragmateyseis-me-tin-chirona-gia-ton-asprigia-symfona-me-toys-ispanoys-125123",
+      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/imago1058494833h.jpg?crop=2048,1152,0,5",
+      "publishedAt": "2026-12-27T20:22:00.000Z"
+    },
+    {
+      "id": "646cf2f02c602df7",
+      "sourceId": "gazzetta",
+      "title": "Παναθηναϊκός: Έδειξε προσωπικότητα, αδίκησε τον εαυτό του για άνετο πέρασμα",
+      "summary": "Ο Γιώργος Κούβαρης γράφει για την δύσκολη επικράτηση του Παναθηναϊκού στη Θεσσαλονίκη απέναντι στον ΠΑΟΚ που τον έφερε πιο κοντά στην κατάκτηση της 1ης θέσης στην κανονική περίοδο της GBL, στέκεται στην προσωπικότητα των Σλούκα-Ναν αλλά και στα πράγματα που χρειάζονται άμεσης βελτίωσης.",
+      "url": "https://www.gazzetta.gr/basketball/basket-league/2598536/panathinaikos-edeixe-prosopikotita-adikise-ton-eayto-toy-gia-aneto",
+      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/sloukas_intime_1.jpg?itok=VSHmyeoW",
+      "publishedAt": "2026-12-27T20:00:00.000Z"
     },
     {
       "id": "49eb87df9b683170",
@@ -122,15 +176,6 @@
       "publishedAt": "2026-12-27T18:27:22.000Z"
     },
     {
-      "id": "f78103dc3e7c9f49",
-      "sourceId": "sdna",
-      "title": "Μενέτι: «Ο Τρινκιέρι είπε ότι είναι κακή συντροφιά ο εκνευρισμός - Δεν παίξαμε καλά αλλά προσαρμοστήκαμε»",
-      "summary": "Μετά την ήττα του ΠΑΟΚ από τον Παναθηναϊκό AKTOR ο Μασιμιλιάνο Μενέτι στάθηκε στα όσα τους είπε ο Αντρέα Τρινκιέρι μετά τον αγώνα, ενώ υπογράμμισε...",
-      "url": "https://www.sdna.gr/mpasket/1500600_meneti-o-trinkieri-eipe-oti-einai-kaki-syntrofia-o-ekneyrismos-den-paixame-kala",
-      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/imagess1%20%286%29.jpg?itok=ast7covR",
-      "publishedAt": "2026-12-27T18:27:00.000Z"
-    },
-    {
       "id": "f7d65e667c9f6ed7",
       "sourceId": "athletiko",
       "title": "Δύσκολα με Φενέρμπαχτσε οι Χέιζ-Ντέιβις και Γιαμπουσέλε για τον Παναθηναϊκό",
@@ -138,15 +183,6 @@
       "url": "https://www.athletiko.gr/dyskola-me-fenermpachtse-oi-cheiz-nteivis-kai-giampoysele-gia-ton-panathinaiko-125050",
       "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/43/7113744.jpg?crop=2048,1152,1,0",
       "publishedAt": "2026-12-27T18:24:00.000Z"
-    },
-    {
-      "id": "fdcc7ad53ff08a24",
-      "sourceId": "sdna",
-      "title": "Τσιάρας για τη διαιτησία στο ΠΑΟΚ - ΠΑΟ: «Έγιναν πράγματα που διαμόρφωσαν το αποτέλεσμα»",
-      "summary": "Ο Γιώργος Τσιάρας έκανε μία τοποθέτηση για το παιχνίδι του ΠΑΟΚ με τον Παναθηναϊκό, δείχνοντας τη διαιτησία.",
-      "url": "https://www.sdna.gr/mpasket/1500595_tsiaras-gia-ti-diaitisia-sto-paok-pao-eginan-pragmata-poy-diamorfosan-apotelesma",
-      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/Screenshot%202026-12-27%20201826.png?itok=-XW3Nk4b",
-      "publishedAt": "2026-12-27T18:22:49.000Z"
     },
     {
       "id": "2f8413b5ae56a74e",
@@ -363,24 +399,6 @@
       "url": "https://www.gazzetta.gr/basketball/basket-league/2598448/paok-panathinaikos-i-thermi-agkalia-toy-omprantobits-me-ton",
       "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/obradovic_calathes.jpg?itok=JqJ2TgJl",
       "publishedAt": "2026-12-27T15:37:05.000Z"
-    },
-    {
-      "id": "9cf7ad086da221bd",
-      "sourceId": "athletiko",
-      "title": "Ποιος είναι ο Γιώργος Χαραλαμπίδης που συμπεριλήφθηκε στην αποστολή του ΠΑΟΚ κόντρα στον Παναθηναϊκό",
-      "summary": "ΠΑΟΚ και Παναθηναϊκός κοντράρονται στην «PAOK Sports Arena» στο μεγάλο ντέρμπι της 12ης αγωνιστικής της Stoiximan GBL με φόντο την κορυφή του ...",
-      "url": "https://www.athletiko.gr/poios-einai-o-giorgos-charalampidis-poy-symperilifthike-stin-apostoli-toy-paok-kontra-ston-panathinaiko-125020",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/charalampidis-1-1536x1024.jpg?crop=1536,864,0,0",
-      "publishedAt": "2026-12-27T15:23:00.000Z"
-    },
-    {
-      "id": "0874028e9f00a859",
-      "sourceId": "athletiko",
-      "title": "Με τον νεαρό Χαραλαμπίδη η 12αδα του ΠΑΟΚ κόντρα στον Παναθηναϊκό",
-      "summary": "Με μια μίνι... έκπληξη θα παραταχθεί ο ΠΑΟΚ απέναντι στον Παναθηναϊκό, στην «PAOK Sports Arena». Αυτό γιατί ο Αντρέα Τρινκιέρι έδωσε θέση στη 12άδα ...",
-      "url": "https://www.athletiko.gr/me-ton-nearo-charalampidi-i-12ada-toy-paok-kontra-ston-panathinaiko-125015",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/48/7192871.jpg?crop=2048,1152,0,0",
-      "publishedAt": "2026-12-27T14:36:00.000Z"
     },
     {
       "id": "3e3950d67f54b0f2",
