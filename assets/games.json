@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "generatedAt": "2026-12-26T22:46:39.021Z",
+  "generatedAt": "2026-12-27T01:57:01.855Z",
   "generator": "scripts/build-games.mjs",
   "notice": "Generated file — do not edit by hand. Run `node scripts/build-games.mjs` to refresh.",
   "sources": [
@@ -1177,7 +1177,7 @@
       }
     },
     {
-      "id": "football-2027-01-16-a-x",
+      "id": "football-2027-01-17-a-x",
       "order": 48,
       "department": "football",
       "sport": "football",
@@ -1188,14 +1188,14 @@
       "home": false,
       "opponent": "ΟΦΗ",
       "venue": null,
-      "start": "2027-01-16T18:00",
+      "start": "2027-01-17T17:00",
       "timeConfirmed": true,
       "status": "scheduled",
       "score": null,
       "conflict": false,
       "source": {
         "id": "gazzetta-gr",
-        "url": "https://www.gazzetta.gr/football/stoiximan-super-league/live-ofi-panathinaikos-16-01-2027"
+        "url": "https://www.gazzetta.gr/football/stoiximan-super-league/live-ofi-panathinaikos-17-01-2027"
       }
     },
     {
@@ -1221,7 +1221,7 @@
       }
     },
     {
-      "id": "football-2027-01-23-h-x",
+      "id": "football-2027-01-24-h-x",
       "order": 50,
       "department": "football",
       "sport": "football",
@@ -1232,14 +1232,14 @@
       "home": true,
       "opponent": "Ατρόμητος",
       "venue": "Ολυμπιακό Στάδιο Αθηνών «Σπύρος Λούης» (ΟΑΚΑ)",
-      "start": "2027-01-23T18:00",
+      "start": "2027-01-24T17:30",
       "timeConfirmed": true,
       "status": "scheduled",
       "score": null,
       "conflict": false,
       "source": {
         "id": "gazzetta-gr",
-        "url": "https://www.gazzetta.gr/football/stoiximan-super-league/live-panathinaikos-atromitos-athinvn-23-01-2027"
+        "url": "https://www.gazzetta.gr/football/stoiximan-super-league/live-panathinaikos-atromitos-athinvn-24-01-2027"
       }
     },
     {
@@ -1265,7 +1265,7 @@
       }
     },
     {
-      "id": "football-2027-01-30-h-x",
+      "id": "football-2027-01-31-h-x",
       "order": 52,
       "department": "football",
       "sport": "football",
@@ -1276,14 +1276,14 @@
       "home": true,
       "opponent": "Ολυμπιακός",
       "venue": "Ολυμπιακό Στάδιο Αθηνών «Σπύρος Λούης» (ΟΑΚΑ)",
-      "start": "2027-01-30T18:00",
+      "start": "2027-01-31T19:00",
       "timeConfirmed": true,
       "status": "scheduled",
       "score": null,
       "conflict": false,
       "source": {
         "id": "gazzetta-gr",
-        "url": "https://www.gazzetta.gr/football/stoiximan-super-league/live-panathinaikos-olympiakos-30-01-2027"
+        "url": "https://www.gazzetta.gr/football/stoiximan-super-league/live-panathinaikos-olympiakos-31-01-2027"
       }
     },
     {
@@ -1331,7 +1331,7 @@
       }
     },
     {
-      "id": "football-2027-02-06-a-x",
+      "id": "football-2027-02-07-a-x",
       "order": 55,
       "department": "football",
       "sport": "football",
@@ -1342,14 +1342,14 @@
       "home": false,
       "opponent": "Άρης",
       "venue": null,
-      "start": "2027-02-06T18:00",
+      "start": "2027-02-07T19:30",
       "timeConfirmed": true,
       "status": "scheduled",
       "score": null,
       "conflict": false,
       "source": {
         "id": "gazzetta-gr",
-        "url": "https://www.gazzetta.gr/football/stoiximan-super-league/live-aris-panathinaikos-06-02-2027"
+        "url": "https://www.gazzetta.gr/football/stoiximan-super-league/live-aris-panathinaikos-07-02-2027"
       }
     },
     {
@@ -1375,7 +1375,7 @@
       }
     },
     {
-      "id": "football-2027-02-13-h-x",
+      "id": "football-2027-02-14-h-x",
       "order": 57,
       "department": "football",
       "sport": "football",
@@ -1386,18 +1386,18 @@
       "home": true,
       "opponent": "Καλαμάτα",
       "venue": "Ολυμπιακό Στάδιο Αθηνών «Σπύρος Λούης» (ΟΑΚΑ)",
-      "start": "2027-02-13T18:00",
+      "start": "2027-02-14T17:30",
       "timeConfirmed": true,
       "status": "scheduled",
       "score": null,
       "conflict": false,
       "source": {
         "id": "gazzetta-gr",
-        "url": "https://www.gazzetta.gr/football/stoiximan-super-league/live-panathinaikos-kalamata-13-02-2027"
+        "url": "https://www.gazzetta.gr/football/stoiximan-super-league/live-panathinaikos-kalamata-14-02-2027"
       }
     },
     {
-      "id": "football-2027-02-20-a-x",
+      "id": "football-2027-02-21-a-x",
       "order": 58,
       "department": "football",
       "sport": "football",
@@ -1408,18 +1408,18 @@
       "home": false,
       "opponent": "Παναιτωλικός",
       "venue": null,
-      "start": "2027-02-20T18:00",
+      "start": "2027-02-21T17:00",
       "timeConfirmed": true,
       "status": "scheduled",
       "score": null,
       "conflict": false,
       "source": {
         "id": "gazzetta-gr",
-        "url": "https://www.gazzetta.gr/football/stoiximan-super-league/live-panaitolikos-panathinaikos-20-02-2027"
+        "url": "https://www.gazzetta.gr/football/stoiximan-super-league/live-panaitolikos-panathinaikos-21-02-2027"
       }
     },
     {
-      "id": "football-2027-02-27-h-elabet",
+      "id": "football-2027-02-28-h-elabet",
       "order": 59,
       "department": "football",
       "sport": "football",
@@ -1430,14 +1430,14 @@
       "home": true,
       "opponent": "Βόλος Elabet",
       "venue": "Ολυμπιακό Στάδιο Αθηνών «Σπύρος Λούης» (ΟΑΚΑ)",
-      "start": "2027-02-27T18:00",
+      "start": "2027-02-28T17:30",
       "timeConfirmed": true,
       "status": "scheduled",
       "score": null,
       "conflict": false,
       "source": {
         "id": "gazzetta-gr",
-        "url": "https://www.gazzetta.gr/football/stoiximan-super-league/live-panathinaikos-volos-elabet-27-02-2027"
+        "url": "https://www.gazzetta.gr/football/stoiximan-super-league/live-panathinaikos-volos-elabet-28-02-2027"
       }
     },
     {
@@ -1474,7 +1474,7 @@
       "home": false,
       "opponent": "Κηφισιά",
       "venue": null,
-      "start": "2027-03-06T18:00",
+      "start": "2027-03-06T19:30",
       "timeConfirmed": true,
       "status": "scheduled",
       "score": null,
@@ -1529,7 +1529,7 @@
       }
     },
     {
-      "id": "football-2027-03-13-h-x",
+      "id": "football-2027-03-14-h-x",
       "order": 64,
       "department": "football",
       "sport": "football",
@@ -1540,14 +1540,14 @@
       "home": true,
       "opponent": "Λεβαδειακός",
       "venue": "Ολυμπιακό Στάδιο Αθηνών «Σπύρος Λούης» (ΟΑΚΑ)",
-      "start": "2027-03-13T18:00",
+      "start": "2027-03-14T17:30",
       "timeConfirmed": true,
       "status": "scheduled",
       "score": null,
       "conflict": false,
       "source": {
         "id": "gazzetta-gr",
-        "url": "https://www.gazzetta.gr/football/stoiximan-super-league/live-panathinaikos-levadeiakos-13-03-2027"
+        "url": "https://www.gazzetta.gr/football/stoiximan-super-league/live-panathinaikos-levadeiakos-14-03-2027"
       }
     },
     {
@@ -1573,7 +1573,7 @@
       }
     },
     {
-      "id": "football-2027-03-20-a-x",
+      "id": "football-2027-03-21-a-x",
       "order": 66,
       "department": "football",
       "sport": "football",
@@ -1584,14 +1584,14 @@
       "home": false,
       "opponent": "ΑΕΚ",
       "venue": null,
-      "start": "2027-03-20T18:00",
+      "start": "2027-03-21T18:00",
       "timeConfirmed": true,
       "status": "scheduled",
       "score": null,
       "conflict": false,
       "source": {
         "id": "gazzetta-gr",
-        "url": "https://www.gazzetta.gr/football/stoiximan-super-league/live-aek-panathinaikos-20-03-2027"
+        "url": "https://www.gazzetta.gr/football/stoiximan-super-league/live-aek-panathinaikos-21-03-2027"
       }
     },
     {
