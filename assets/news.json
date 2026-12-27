@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T08:46:07.528Z",
+  "generatedAt": "2026-12-27T15:41:17.627Z",
   "generator": "scripts/build-news.mjs",
   "notice": "Generated file. Do not edit by hand; run the build:news npm script to refresh.",
   "sources": [
@@ -14,7 +14,7 @@
       "id": "sdna",
       "name": "SDNA",
       "url": "https://www.sdna.gr",
-      "items": 2,
+      "items": 3,
       "ok": true
     },
     {
@@ -41,13 +41,121 @@
   ],
   "items": [
     {
-      "id": "e3aa7319e39e1cca",
+      "id": "05aa0f067e61b8cb",
+      "sourceId": "gazzetta",
+      "title": "ΠΑΟΚ - Παναθηναϊκός: Η θερμή αγκαλιά του Ομπράντοβιτς με τον Καλάθη",
+      "summary": "Ο Ομπράντοβιτς και ο Καλάθης είχαν μία θερμή συνάντηση πριν από την έναρξη του ΠΑΟΚ - Παναθηναϊκός.",
+      "url": "https://www.gazzetta.gr/basketball/basket-league/2598448/paok-panathinaikos-i-thermi-agkalia-toy-omprantobits-me-ton",
+      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/obradovic_calathes.jpg?itok=JqJ2TgJl",
+      "publishedAt": "2026-12-27T15:37:05.000Z"
+    },
+    {
+      "id": "9cf7ad086da221bd",
       "sourceId": "athletiko",
-      "title": "Συνδέθηκε με Παναθηναϊκό και ΠΑΟΚ, αλλά κοιτάζει αλλού ο Φρουκ",
-      "summary": "Το μέλλον του Τόνι Φρουκ εξακολουθεί να αποτελεί ένα από τα πιο «καυτά» θέματα στην Κροατία, καθώς ο 25χρονος μεσοεπιθετικός της Ριέκα βρίσκεται ...",
-      "url": "https://www.athletiko.gr/syndethike-me-panathinaiko-kai-paok-alla-koitazei-alloy-o-froyk-124959",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/47/imago1084602949h.jpg?crop=2048,1151,0,107",
-      "publishedAt": "2026-12-27T08:25:00.000Z"
+      "title": "Ποιος είναι ο Γιώργος Χαραλαμπίδης που συμπεριλήφθηκε στην αποστολή του ΠΑΟΚ κόντρα στον Παναθηναϊκό",
+      "summary": "ΠΑΟΚ και Παναθηναϊκός κοντράρονται στην «PAOK Sports Arena» στο μεγάλο ντέρμπι της 12ης αγωνιστικής της Stoiximan GBL με φόντο την κορυφή του ...",
+      "url": "https://www.athletiko.gr/poios-einai-o-giorgos-charalampidis-poy-symperilifthike-stin-apostoli-toy-paok-kontra-ston-panathinaiko-125020",
+      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/charalampidis-1-1536x1024.jpg?crop=1536,864,0,0",
+      "publishedAt": "2026-12-27T15:23:00.000Z"
+    },
+    {
+      "id": "3d52c81611191034",
+      "sourceId": "sdna",
+      "title": "Live: ΠΑΟΚ - Παναθηναϊκός AKTOR (Stoiximan GBL 2026-27)",
+      "summary": null,
+      "url": "https://www.sdna.gr/mpasket/1500539_live-paok-panathinaikos-aktor-stoiximan-gbl-2026-27",
+      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/5352275dd1.jpg?itok=Q2G_wYnk",
+      "publishedAt": "2026-12-27T15:00:00.000Z"
+    },
+    {
+      "id": "a4d0c123d552b0bc",
+      "sourceId": "sdna",
+      "title": "Οι αποστολές του ΠΑΟΚ και του Παναθηναϊκού – Πρώτη για τον Χαραλαμπίδη, με απουσίες οι «πράσινοι»",
+      "summary": "Με τον νεαρό Γιώργο Χαραλαμπίδη για πρώτη φορά στη δωδεκάδα του θα αντιμετωπίσει ο ΠΑΟΚ τον Παναθηναϊκό, ο οποίος θα παραταχθεί με έντεκα παίκτες...",
+      "url": "https://www.sdna.gr/mpasket/1500550_oi-apostoles-toy-paok-kai-toy-panathinaikoy-proti-gia-ton-haralampidi-me-apoysies",
+      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/5352277.jpg?itok=QwlEECde",
+      "publishedAt": "2026-12-27T14:38:05.000Z"
+    },
+    {
+      "id": "0874028e9f00a859",
+      "sourceId": "athletiko",
+      "title": "Με τον νεαρό Χαραλαμπίδη η 12αδα του ΠΑΟΚ κόντρα στον Παναθηναϊκό",
+      "summary": "Με μια μίνι... έκπληξη θα παραταχθεί ο ΠΑΟΚ απέναντι στον Παναθηναϊκό, στην «PAOK Sports Arena». Αυτό γιατί ο Αντρέα Τρινκιέρι έδωσε θέση στη 12άδα ...",
+      "url": "https://www.athletiko.gr/me-ton-nearo-charalampidi-i-12ada-toy-paok-kontra-ston-panathinaiko-125015",
+      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/48/7192871.jpg?crop=2048,1152,0,0",
+      "publishedAt": "2026-12-27T14:36:00.000Z"
+    },
+    {
+      "id": "3e3950d67f54b0f2",
+      "sourceId": "gazzetta",
+      "title": "ΠΑΟΚ: 12άδα με το 15χρονο Χαραλαμπίδη για πρώτη φορά",
+      "summary": "O Γιώργος Χαραλαμπίδης συμμετέχει για πρώτη φορά σε 12άδα του ΠΑΟΚ, πριν κλείσει καν τα 16, με τον Αντρέα Τρινκιέρι να τον υπολογίζει για το ντέρμπι με τον Παναθηναϊκό.",
+      "url": "https://www.gazzetta.gr/basketball/basket-league/2598426/paok-12ada-me-15hrono-haralampidi-gia-proti-fora",
+      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/790208462_18619326250014864_735171640671068395_n_1.jpg?itok=pwZSvHH7",
+      "publishedAt": "2026-12-27T14:24:49.000Z"
+    },
+    {
+      "id": "51f0b2659c0576b4",
+      "sourceId": "sdna",
+      "title": "Magic...εκπομπή στις 19.30, αμέσως μετά το ΠΑΟΚ-Παναθηναϊκός!",
+      "summary": "Στις 19.30 η γνωστή δημοσιογραφική παρέα του SDNA θα αναλύσει τα πάντα για το ντέρμπι της Πυλαίας και όχι μόνο.",
+      "url": "https://www.sdna.gr/mpasket/1500547_magicekpompi-stis-1930-amesos-meta-paok-panathinaikos",
+      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/Magic%20euroleague_0_0_7.png?itok=ZWM7u4-T",
+      "publishedAt": "2026-12-27T14:23:37.000Z"
+    },
+    {
+      "id": "068334634dcc5ec4",
+      "sourceId": "athletiko",
+      "title": "Στο PAOK Sports Arena δύο ώρες πριν από το τζάμπολ για ατομική προπόνηση ο Γκραντ - Το video του Athletiko",
+      "summary": "Ο Παναθηναϊκός βρίσκεται στη Θεσσαλονίκη για να αντιμετωπίσει τον ΠΑΟΚ, σε ντέρμπι κορυφής στο πλαίσιο της 12ης αγωνιστικής της Stoiximan GBL. Ο ...",
+      "url": "https://www.athletiko.gr/sto-paok-sports-arena-dyo-ores-prin-apo-to-tzampol-gia-atomiki-doyleia-o-gkrant-video-125006",
+      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/958282940-1724813689035265-7072435058674404242-n.jpg",
+      "publishedAt": "2026-12-27T13:34:00.000Z"
+    },
+    {
+      "id": "6b28187216a11f73",
+      "sourceId": "gazzetta",
+      "title": "Παναθηναϊκός: Με 11αδα κόντρα στον ΠΑΟΚ - Ο ειδικός λόγος που έμεινε εκτός ο Φρανσίσκο",
+      "summary": "Ο Σιλβέν Φρανσίσκο δεν θα είναι διαθέσιμος για το παιχνίδι του Παναθηναϊκού κόντρα στον ΠΑΟΚ στη Θεσσαλονίκη.",
+      "url": "https://www.gazzetta.gr/2598415/panathinaikos-me-11ada-kontra-ston-paok-o-eidikos-logos-poy-emeine-ektos",
+      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-11/francisco-eurokinissi_4.jpg?itok=cU0mZymR",
+      "publishedAt": "2026-12-27T13:31:02.000Z"
+    },
+    {
+      "id": "59d36a05468619c4",
+      "sourceId": "athletiko",
+      "title": "Χωρίς Χάτζινς και Μοτιεγιούνας ο ΠΑΟΚ κόντρα στον Παναθηναϊκό - Η εξάδα ξένων του Τρινκιέρι",
+      "summary": "Ο ΠΑΟΚ υποδέχεται τον Παναθηναϊκό στην «PAOK Sports Arena» για τη 12η αγωνιστική της Stoiximan GBL, σε ένα από τα μεγαλύτερα εγχώρια ντέρμπι της ...",
+      "url": "https://www.athletiko.gr/choris-chatzins-kai-motiegioynas-o-paok-kontra-ston-panathinaiko-i-exada-xenon-toy-trinkieri-125000",
+      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/7197676.JPG?crop=2048,1152,0,86",
+      "publishedAt": "2026-12-27T13:15:00.000Z"
+    },
+    {
+      "id": "f38b8fd1d7f0f1be",
+      "sourceId": "athletiko",
+      "title": "Με πέντε ξένους ο Παναθηναϊκός κόντρα στον ΠΑΟΚ: Εκτός ο Φρανσίσκο",
+      "summary": "Ο Παναθηναϊκός ετοιμάζεται να δώσει ένα δύσκολο ντέρμπι για τη 12η αγωνιστική της Stoiximan GBL, αντιμετωπίζοντας τον ΠΑΟΚ στο κατάμεστο «Παλατάκι» ...",
+      "url": "https://www.athletiko.gr/me-pente-xenoys-o-panathinaikos-kontra-ston-paok-ektos-o-fransisko-125001",
+      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/5504972.jpg?crop=2048,1152,2,0",
+      "publishedAt": "2026-12-27T13:14:00.000Z"
+    },
+    {
+      "id": "3142ed1adf025db6",
+      "sourceId": "gazzetta",
+      "title": "Superleague: Η σύγκριση της βαθμολογίας με τα Χριστούγεννα του 2025",
+      "summary": "Η σύγκριση της βαθμολογίας των φετινών με τα περσινά (2025) Χριστούγεννα έχει μεγάλες διαφοφές και κυρίως το...μπαμ του Παναθηναϊκού.",
+      "url": "https://www.gazzetta.gr/football/superleague/2598377/superleague-i-sygkrisi-tis-bathmologias-me-ta-hristoygenna-toy-2025",
+      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/oly_pao_0.jpg?itok=fKdxSBal",
+      "publishedAt": "2026-12-27T10:06:05.000Z"
+    },
+    {
+      "id": "f43e5fcacc99a09b",
+      "sourceId": "athletiko",
+      "title": "Ο Παναθηναϊκός έχει διπλό στόχο στο μεγάλο παιχνίδι κόντρα στον ΠΑΟΚ στη Θεσσαλονίκη",
+      "summary": "Η ήττα από την Ντουμπάι ανήκει στο παρελθόν. Χρόνος για χάσιμο δεν υπάρχει εξάλλου, καθώς οι υποχρεώσεις είναι διαδοχικές και ο Παναθηναϊκός πρέπει να...",
+      "url": "https://www.athletiko.gr/o-panathinaikos-echei-diplo-stocho-sto-megalo-paichnidi-kontra-ston-paok-sti-thessaloniki-124944",
+      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/7220201.JPG",
+      "publishedAt": "2026-12-27T09:13:00.000Z"
     },
     {
       "id": "e0dc6d113f25f31f",
@@ -59,33 +167,6 @@
       "publishedAt": "2026-12-27T08:08:39.000Z"
     },
     {
-      "id": "ca46b39f308be1c2",
-      "sourceId": "sdna",
-      "title": "ΜΜΕ Κροατίας: Ομάδες του MLS στην κούρσα για Φρουκ που ενδιαφέρθηκε ο Παναθηναϊκός",
-      "summary": "Σε διαπραγματεύσεις με ομάδες από τα πέντε κορυφαία πρωταθλήματα της Ευρώπης, αλλά και από το MLS, βρίσκεται ο Τόνι Φρουκ, σύμφωνα με όσα αναφέρουν...",
-      "url": "https://www.sdna.gr/podosfairo/1500469_mme-kroatias-omades-toy-mls-stin-koyrsa-gia-froyk-poy-endiaferthike-o",
-      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/Stigmiotypo%202026-12-27%2C%209.42.29%20pm.png?itok=8iAoDkyl",
-      "publishedAt": "2026-12-27T07:30:00.000Z"
-    },
-    {
-      "id": "9681bf669aae3d47",
-      "sourceId": "athletiko",
-      "title": "Το καταιγιστικό πρόγραμμα του Παναθηναϊκού: Από Θεσσαλονίκη απευθείας Κωνσταντινούπολη",
-      "summary": "Μετά το Ντουμπάι η επόμενη στάση για τον Παναθηναϊκό είναι η Θεσσαλονίκη. Οι πράσινοι αντιμετωπίζουν τον ΠΑΟΚ, στο PAOK Sports Arena, που αναμένεται ...",
-      "url": "https://www.athletiko.gr/to-kataigistiko-programma-toy-panathinaikoy-apo-thessaloniki-apeytheias-konstantinoypoli-124945",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/7219893-UsqR8.JPG",
-      "publishedAt": "2026-12-27T06:46:00.000Z"
-    },
-    {
-      "id": "92629e6f21fae267",
-      "sourceId": "sdna",
-      "title": "Ματσάρα ΠΑΟΚ-Παναθηναϊκός, που κρίνει πράγματα για την πρωτιά!",
-      "summary": "Ο «Δικέφαλος του Βορρά» υποδέχεται τους «πράσινους» σε μία μάχη, το αποτέλεσμα της οποίας θα δείξει πολλά για την βαθμολογία της κανονικής περιόδου.",
-      "url": "https://www.sdna.gr/mpasket/1500458_matsara-paok-panathinaikos-poy-krinei-pragmata-gia-tin-protia",
-      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/pylaia%21.jpg?itok=5hxXu2My",
-      "publishedAt": "2026-12-27T06:30:00.000Z"
-    },
-    {
       "id": "31e3860619ab46c9",
       "sourceId": "gazzetta",
       "title": "Stoiximan GBL: Ντέρμπι κορυφής ανάμεσα σε ΠΑΟΚ - Παναθηναϊκό, μεγάλη μάχη στο Περιστέρι",
@@ -93,33 +174,6 @@
       "url": "https://www.gazzetta.gr/basketball/basket-league/2598348/stoiximan-gbl-ntermpi-koryfis-anamesa-se-paok-panathinaiko-megali",
       "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/5352112_1.jpg?itok=s1G4en8S",
       "publishedAt": "2026-12-27T06:27:25.000Z"
-    },
-    {
-      "id": "244caa38516fbbac",
-      "sourceId": "athletiko",
-      "title": "Πόσους βαθμούς είχαν οι τελευταίοι 20 πρωταθλητές μετά από 15 ματς και η σύγκριση με τον φετινό Παναθηναϊκό",
-      "summary": "Ο Παναθηναϊκός ολοκλήρωσε τις αγωνιστικές του υποχρεώσεις για το 2026 έχοντας συγκεντρώσει 42 από τους 45 διαθέσιμους βαθμούς στη Stoiximan Super ...",
-      "url": "https://www.athletiko.gr/posoys-vathmoys-eichan-oi-teleytaioi-20-protathlites-meta-apo-15-mats-kai-i-sygkrisi-me-ton-fetino-panathinaiko-124889",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/7215807.JPG?crop=2048,1152,0,212",
-      "publishedAt": "2026-12-27T06:11:00.000Z"
-    },
-    {
-      "id": "b4efe81656bc693d",
-      "sourceId": "athletiko",
-      "title": "ΠΑΟΚ - Παναθηναϊκός: Η ώρα και το κανάλι του μεγάλου ντέρμπι",
-      "summary": "Η 12η αγωνιστική της Stoiximan GBL έρχεται με γεμάτο πρόγραμμα, εκεί όπου φυσικά δεσπόζει το πολυαναμενόμενο ντέρμπι της «PAOK Sports Arena», ανάμεσα ...",
-      "url": "https://www.athletiko.gr/paok-panathinaikos-i-ora-kai-to-kanali-toy-megaloy-ntermpi-124928",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/47/7174107.jpg",
-      "publishedAt": "2026-12-27T05:30:00.000Z"
-    },
-    {
-      "id": "c0fd048b113c3a5e",
-      "sourceId": "athletiko",
-      "title": "Ο Σίριλ Ντέσερς γύρισε απ’ το «σκοτάδι» για να φωτίσει με γκολ τον δρόμο του Παναθηναϊκού",
-      "summary": "Υπάρχουν αρκετοί τρόποι για να αξιολογήσει κανείς την έως τώρα παρουσία του Σίριλ Ντέσερς στον εφετινό Παναθηναϊκό. Ο πιο «εύκολος» είναι να σταθεί ...",
-      "url": "https://www.athletiko.gr/o-siril-ntesers-ghyrise-ap-to-skotadi-ghia-na-fotisei-me-ghkol-to-dromo-toy-panathinaikou-124606",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/5513025.jpg?crop=2048,1152,0,41",
-      "publishedAt": "2026-12-26T21:42:00.000Z"
     },
     {
       "id": "7318071e6e302fb6",
@@ -156,15 +210,6 @@
       "url": "https://monobala.gr/panathinaikos-nees-eikones-apo-tis-ergasies-ston-votaniko-video/",
       "imageUrl": "https://monobala.gr/wp-content/uploads/2026/12/votaniks.jpg",
       "publishedAt": "2026-12-26T17:29:15.000Z"
-    },
-    {
-      "id": "489a9fdda801f18e",
-      "sourceId": "athletiko",
-      "title": "«Η θέα από μέσα»: Εντυπωσιακό βίντεο του Παναθηναϊκού από τον Βοτανικό με... αθέατα σημεία και Ακρόπολη!",
-      "summary": "Μπορεί να διανύουμε την περίοδο των Χριστουγέννων, ωστόσο οι εργασίες για την ανέγερση του νέου γηπέδου του Παναθηναϊκού στον Βοτανικό συνεχίζονται, ...",
-      "url": "https://www.athletiko.gr/i-thea-apo-mesa-entyposiako-vinteo-toy-panathinaikoy-apo-ton-votaniko-me-atheata-simeia-kai-akropoli-124919",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/stighmiotipo-othonis-2026-12-26-192256.png",
-      "publishedAt": "2026-12-26T17:25:00.000Z"
     },
     {
       "id": "a837e57387d22808",
@@ -606,42 +651,6 @@
       "url": "https://www.gazzetta.gr/basketball/euroleague/2597808/goyokap-giati-na-epistrepso-diabatirio-moy-eimai-poly-yperifanos",
       "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/walkup_dubai_x.jpg?itok=DVJqgTQv",
       "publishedAt": "2026-12-23T19:29:50.000Z"
-    },
-    {
-      "id": "feea51fa6ba9ecd2",
-      "sourceId": "gazzetta",
-      "title": "Παναθηναϊκός - Ολυμπιακός: Πιθανά τρία ντέρμπι αιωνίων σε 11-12 μέρες",
-      "summary": "Το διάστημα 31 Γενάρη - 12 Φεβρουαρίου είναι πιθανό να γίνουν τρία ντέρμπι Ολυμπιακός - Παναθηναϊκός.",
-      "url": "https://www.gazzetta.gr/football/superleague/2597805/panathinaikos-olympiakos-pithana-tria-ntermpi-aionion-se-11-12-meres",
-      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/olympiakos_-_panathinaikos_1.jpg?itok=pdJVAyKC",
-      "publishedAt": "2026-12-23T19:15:16.000Z"
-    },
-    {
-      "id": "be3db66f44bfae67",
-      "sourceId": "gazzetta",
-      "title": "Ρογκαβόπουλος: «Χάσαμε μόνοι μας το παιχνίδι»",
-      "summary": "Ο Νίκος Ρογκαβόπουλος, στις δηλώσεις του μετά την ήττα του Παναθηναϊκού από τη Ντουμπάι, αναφέρθηκε στην αισιοδοξία που έχει για τη συνέχεια της σεζόν.",
-      "url": "https://www.gazzetta.gr/basketball/euroleague/2597803/rogkabopoylos-hasame-monoi-mas-paihnidi",
-      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/rogkavopoulos_eurokinissi_0.jpg?itok=Eb6j7vvW",
-      "publishedAt": "2026-12-23T19:13:37.000Z"
-    },
-    {
-      "id": "ec71bd168f07eb3d",
-      "sourceId": "gazzetta",
-      "title": "Φαλ: «Πιστεύω ότι σε αυτόν τον πρώτο γύρο δεν ανταποκριθήκαμε στις προσδοκίες μας»",
-      "summary": "Ο Μουστάφα Φαλ μίλησε την κάμερα της NOVA μετά την ήττα του Παναθηναϊκού από την Ντουμπάι BC και τόνισε στον λόγο που η ομάδα του έκανε τόσα λάθη.",
-      "url": "https://www.gazzetta.gr/basketball/euroleague/2597800/fal-pisteyo-oti-se-ayton-ton-proto-gyro-den-antapokrithikame-stis",
-      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-10/fall_eurokinisi_1_1.jpg?itok=eSyCG6SN",
-      "publishedAt": "2026-12-23T19:09:29.000Z"
-    },
-    {
-      "id": "0cabef066794b2f1",
-      "sourceId": "gazzetta",
-      "title": "Ομπράντοβιτς: «Πρέπει να έχουμε τον στόχο στο μυαλό μας, να καταλάβουμε ότι υπάρχουν κάποια πράγματα που πρέπει να αλλάξουμε»",
-      "summary": "Διαβάστε όλα όσα είπε ο Ζέλικο Ομπράντοβιτς στις δηλώσεις του στη συνέντευξη Τύπου, μετά την ήττα του Παναθηναϊκού από την Ντουμπάι BC.",
-      "url": "https://www.gazzetta.gr/basketball/euroleague/2597797/omprantobits-prepei-na-ehoyme-ton-stoho-sto-myalo-mas-na-katalaboyme",
-      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/obradovic_eurokinissi_1.jpg?itok=Wt6CJgvd",
-      "publishedAt": "2026-12-23T19:00:57.000Z"
     },
     {
       "id": "8f749577a8fe64d7",
