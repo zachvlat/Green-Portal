@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T01:56:35.612Z",
+  "generatedAt": "2026-12-27T08:46:07.528Z",
   "generator": "scripts/build-news.mjs",
   "notice": "Generated file. Do not edit by hand; run the build:news npm script to refresh.",
   "sources": [
@@ -14,7 +14,7 @@
       "id": "sdna",
       "name": "SDNA",
       "url": "https://www.sdna.gr",
-      "items": 0,
+      "items": 2,
       "ok": true
     },
     {
@@ -40,6 +40,78 @@
     }
   ],
   "items": [
+    {
+      "id": "e3aa7319e39e1cca",
+      "sourceId": "athletiko",
+      "title": "Συνδέθηκε με Παναθηναϊκό και ΠΑΟΚ, αλλά κοιτάζει αλλού ο Φρουκ",
+      "summary": "Το μέλλον του Τόνι Φρουκ εξακολουθεί να αποτελεί ένα από τα πιο «καυτά» θέματα στην Κροατία, καθώς ο 25χρονος μεσοεπιθετικός της Ριέκα βρίσκεται ...",
+      "url": "https://www.athletiko.gr/syndethike-me-panathinaiko-kai-paok-alla-koitazei-alloy-o-froyk-124959",
+      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/47/imago1084602949h.jpg?crop=2048,1151,0,107",
+      "publishedAt": "2026-12-27T08:25:00.000Z"
+    },
+    {
+      "id": "e0dc6d113f25f31f",
+      "sourceId": "gazzetta",
+      "title": "Αθλητικές μεταδόσεις σήμερα: Το Ολυμπιακός-Μύκονος, το ΠΑΟΚ-Παναθηναϊκός και οι σημαντικότερες αναμετρήσεις της ημέρας",
+      "summary": "Δείτε την ώρα και το κανάλι μετάδοσης των σημαντικότερων αναμετρήσεων της ημέρας.",
+      "url": "https://www.gazzetta.gr/basketball/basket-league/2598360/athlitikes-metadoseis-simera-olympiakos-mykonos-paok-panathinaikos",
+      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/peristeri_intime_1.jpg?itok=ZcugmavC",
+      "publishedAt": "2026-12-27T08:08:39.000Z"
+    },
+    {
+      "id": "ca46b39f308be1c2",
+      "sourceId": "sdna",
+      "title": "ΜΜΕ Κροατίας: Ομάδες του MLS στην κούρσα για Φρουκ που ενδιαφέρθηκε ο Παναθηναϊκός",
+      "summary": "Σε διαπραγματεύσεις με ομάδες από τα πέντε κορυφαία πρωταθλήματα της Ευρώπης, αλλά και από το MLS, βρίσκεται ο Τόνι Φρουκ, σύμφωνα με όσα αναφέρουν...",
+      "url": "https://www.sdna.gr/podosfairo/1500469_mme-kroatias-omades-toy-mls-stin-koyrsa-gia-froyk-poy-endiaferthike-o",
+      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/Stigmiotypo%202026-12-27%2C%209.42.29%20pm.png?itok=8iAoDkyl",
+      "publishedAt": "2026-12-27T07:30:00.000Z"
+    },
+    {
+      "id": "9681bf669aae3d47",
+      "sourceId": "athletiko",
+      "title": "Το καταιγιστικό πρόγραμμα του Παναθηναϊκού: Από Θεσσαλονίκη απευθείας Κωνσταντινούπολη",
+      "summary": "Μετά το Ντουμπάι η επόμενη στάση για τον Παναθηναϊκό είναι η Θεσσαλονίκη. Οι πράσινοι αντιμετωπίζουν τον ΠΑΟΚ, στο PAOK Sports Arena, που αναμένεται ...",
+      "url": "https://www.athletiko.gr/to-kataigistiko-programma-toy-panathinaikoy-apo-thessaloniki-apeytheias-konstantinoypoli-124945",
+      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/7219893-UsqR8.JPG",
+      "publishedAt": "2026-12-27T06:46:00.000Z"
+    },
+    {
+      "id": "92629e6f21fae267",
+      "sourceId": "sdna",
+      "title": "Ματσάρα ΠΑΟΚ-Παναθηναϊκός, που κρίνει πράγματα για την πρωτιά!",
+      "summary": "Ο «Δικέφαλος του Βορρά» υποδέχεται τους «πράσινους» σε μία μάχη, το αποτέλεσμα της οποίας θα δείξει πολλά για την βαθμολογία της κανονικής περιόδου.",
+      "url": "https://www.sdna.gr/mpasket/1500458_matsara-paok-panathinaikos-poy-krinei-pragmata-gia-tin-protia",
+      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/pylaia%21.jpg?itok=5hxXu2My",
+      "publishedAt": "2026-12-27T06:30:00.000Z"
+    },
+    {
+      "id": "31e3860619ab46c9",
+      "sourceId": "gazzetta",
+      "title": "Stoiximan GBL: Ντέρμπι κορυφής ανάμεσα σε ΠΑΟΚ - Παναθηναϊκό, μεγάλη μάχη στο Περιστέρι",
+      "summary": "Ο ΠΑΟΚ υποδέχεται τον Παναθηναϊκό στο μεγάλο ντέρμπι της 12ης αγωνιστικής της Stoiximan GBL, με φόντο την κορυφή, ενώ το πρόγραμμα της Κυριακής (27/12) περιλαμβάνει ακόμη έξι αναμετρήσεις.",
+      "url": "https://www.gazzetta.gr/basketball/basket-league/2598348/stoiximan-gbl-ntermpi-koryfis-anamesa-se-paok-panathinaiko-megali",
+      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/5352112_1.jpg?itok=s1G4en8S",
+      "publishedAt": "2026-12-27T06:27:25.000Z"
+    },
+    {
+      "id": "244caa38516fbbac",
+      "sourceId": "athletiko",
+      "title": "Πόσους βαθμούς είχαν οι τελευταίοι 20 πρωταθλητές μετά από 15 ματς και η σύγκριση με τον φετινό Παναθηναϊκό",
+      "summary": "Ο Παναθηναϊκός ολοκλήρωσε τις αγωνιστικές του υποχρεώσεις για το 2026 έχοντας συγκεντρώσει 42 από τους 45 διαθέσιμους βαθμούς στη Stoiximan Super ...",
+      "url": "https://www.athletiko.gr/posoys-vathmoys-eichan-oi-teleytaioi-20-protathlites-meta-apo-15-mats-kai-i-sygkrisi-me-ton-fetino-panathinaiko-124889",
+      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/7215807.JPG?crop=2048,1152,0,212",
+      "publishedAt": "2026-12-27T06:11:00.000Z"
+    },
+    {
+      "id": "b4efe81656bc693d",
+      "sourceId": "athletiko",
+      "title": "ΠΑΟΚ - Παναθηναϊκός: Η ώρα και το κανάλι του μεγάλου ντέρμπι",
+      "summary": "Η 12η αγωνιστική της Stoiximan GBL έρχεται με γεμάτο πρόγραμμα, εκεί όπου φυσικά δεσπόζει το πολυαναμενόμενο ντέρμπι της «PAOK Sports Arena», ανάμεσα ...",
+      "url": "https://www.athletiko.gr/paok-panathinaikos-i-ora-kai-to-kanali-toy-megaloy-ntermpi-124928",
+      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/47/7174107.jpg",
+      "publishedAt": "2026-12-27T05:30:00.000Z"
+    },
     {
       "id": "c0fd048b113c3a5e",
       "sourceId": "athletiko",
@@ -93,42 +165,6 @@
       "url": "https://www.athletiko.gr/i-thea-apo-mesa-entyposiako-vinteo-toy-panathinaikoy-apo-ton-votaniko-me-atheata-simeia-kai-akropoli-124919",
       "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/stighmiotipo-othonis-2026-12-26-192256.png",
       "publishedAt": "2026-12-26T17:25:00.000Z"
-    },
-    {
-      "id": "0abbfd88e2d1ed0e",
-      "sourceId": "athletiko",
-      "title": "Ο Κάνγκουα κάνει διακοπές 5.880 χλμ μακριά από την Αθήνα με... άρωμα Παναθηναϊκού!",
-      "summary": "Μετά την επικράτηση επί του Ηρακλή στο ΟΑΚΑ και την ολοκλήρωση των αγωνιστικών υποχρεώσεων του Παναθηναϊκού για το 2026, ο Τζέικομπ Νίστρουπ έδωσε ...",
-      "url": "https://www.athletiko.gr/o-kangkoya-kanei-diakopes-5-880-chlm-makria-apo-tin-athina-me-aroma-panathinaikoy-124911",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/stighmiotipo-othonis-2026-12-26-181451.png?crop=715,402,4,0",
-      "publishedAt": "2026-12-26T16:33:00.000Z"
-    },
-    {
-      "id": "3dc8fc9c4d34a274",
-      "sourceId": "athletiko",
-      "title": "Γιατί το Στρασβούργο «καίγεται» για πωλήσεις - Το ντόμινο που μπορεί να ευνοήσει τον Παναθηναϊκό για Νάνασι",
-      "summary": "Ο Σεμπάστιαν Νάνασι αποτελεί έναν από τους ποδοσφαιριστές που έχουν προταθεί στον Παναθηναϊκό και η περίπτωσή του αξιολογείται από τους ανθρώπους του ...",
-      "url": "https://www.athletiko.gr/giati-to-strasvourgho-kaighetai-na-poylisei-paiktes-kai-i-syndesi-me-panathinaiko-kai-nanasi-124884",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/imago1082132491h.jpg?crop=2048,1152,0,213",
-      "publishedAt": "2026-12-26T14:42:00.000Z"
-    },
-    {
-      "id": "c2c7a5f6894823c2",
-      "sourceId": "athletiko",
-      "title": "Τρινκιέρι ενόψει Παναθηναϊκού: «Να διαχειριστούμε έξυπνα την ενέργεια του κόσμου»",
-      "summary": "Ο ΠΑΟΚ έβαλε τις τελευταίες... πινελιές στην προετοιμασία του για το ντέρμπι κορυφής με τον Παναθηναϊκό στο Παλατάκι (27/12, 17:30), με τον Αντρέα ...",
-      "url": "https://www.athletiko.gr/trinkieri-enopsei-panathinaikoy-na-diacheiristoyme-exypna-tin-energeia-toy-kosmoy-124900",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/48/7197698.jpg?crop=2048,1152,0,105",
-      "publishedAt": "2026-12-26T14:00:00.000Z"
-    },
-    {
-      "id": "ed7d128aae55eefb",
-      "sourceId": "athletiko",
-      "title": "Χωρίς Μπαζίνα και Περσίδη ο ΠΑΟΚ κόντρα στον Παναθηναϊκό",
-      "summary": "Ο ΠΑΟΚ ολοκλήρωσε την προετοιμασία του ενόψει του ντέρμπι κορυφής με τον Παναθηναϊκό στο Παλατάκι (27/12, 17:30), με τον Αντρέα Τρινκιέρι να καλείται ...",
-      "url": "https://www.athletiko.gr/choris-mpazina-kai-persidi-o-paok-kontra-ston-panathinaiko-124899",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/43/7115510.jpg",
-      "publishedAt": "2026-12-26T13:45:00.000Z"
     },
     {
       "id": "a837e57387d22808",
@@ -606,24 +642,6 @@
       "url": "https://www.gazzetta.gr/basketball/euroleague/2597797/omprantobits-prepei-na-ehoyme-ton-stoho-sto-myalo-mas-na-katalaboyme",
       "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/obradovic_eurokinissi_1.jpg?itok=Wt6CJgvd",
       "publishedAt": "2026-12-23T19:00:57.000Z"
-    },
-    {
-      "id": "11c5b10c9c9158e7",
-      "sourceId": "gazzetta",
-      "title": "Προημιτελικά Κυπέλλου: Παναθηναϊκός - ΠΑΟΚ και στο βάθος Ολυμπιακός",
-      "summary": "Ο ΠΑΟΚ θα αντιμετωπίσει στα προημιτελικά του Κυπέλλου τον Παναθηναϊκό κι ο νικητής στα ημιτελικά τον Ολυμπιακό ή την Καλαμάτα. Οι ημερομηνίες των παιχνιδιών.",
-      "url": "https://www.gazzetta.gr/football/kypello-elladas/2597795/proimitelika-kypelloy-panathinaikos-paok-kai-sto-bathos-olympiakos",
-      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/panathinaikos_-_paok_1.jpg?itok=04cF6f82",
-      "publishedAt": "2026-12-23T18:55:05.000Z"
-    },
-    {
-      "id": "1ff4e50009800b02",
-      "sourceId": "gazzetta",
-      "title": "Δόντια που δεν δαγκώνουν, νύχια που δεν τρομάζουν",
-      "summary": "Ο Νίκος Παπαδογιάννης πιστεύει ότι για τον Παναθηναϊκό το πρώτο μισό της σεζόν φέρνει περισσότερα ερωτήματα, παρά απαντήσεις.",
-      "url": "https://www.gazzetta.gr/basketball/euroleague/2597784/dontia-poy-den-dagkonoyn-nyhia-poy-den-tromazoyn",
-      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/fransisko_1.jpg?itok=fpLG_uSe",
-      "publishedAt": "2026-12-23T18:35:00.000Z"
     },
     {
       "id": "8f749577a8fe64d7",
