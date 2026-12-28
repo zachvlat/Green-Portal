@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T23:48:28.187Z",
+  "generatedAt": "2026-12-28T06:16:39.011Z",
   "generator": "scripts/build-news.mjs",
   "notice": "Generated file. Do not edit by hand; run the build:news npm script to refresh.",
   "sources": [
@@ -14,14 +14,14 @@
       "id": "sdna",
       "name": "SDNA",
       "url": "https://www.sdna.gr",
-      "items": 2,
+      "items": 0,
       "ok": true
     },
     {
       "id": "athletiko",
       "name": "Athletiko",
       "url": "https://www.athletiko.gr",
-      "items": 18,
+      "items": 17,
       "ok": true
     },
     {
@@ -41,15 +41,6 @@
   ],
   "items": [
     {
-      "id": "bdc0a3ed501d98fb",
-      "sourceId": "sdna",
-      "title": "Η εφευρετικότητα στον Ναν συνεχίζεται, ο Παναθηναϊκός «μίλησε»",
-      "summary": "Πάλι μηδέν. Ο Κέντρικ Ναν τελείωσε άλλο ένα ματς χωρίς να εκτελέσει ούτε μία βολή. Δεκαπέντε σουτ, 22 πόντοι, η μπάλα μόνιμα στα χέρια του, όλη η...",
-      "url": "https://www.sdna.gr/mpasket/1500622_i-efeyretikotita-ston-nan-synehizetai-o-panathinaikos-milise",
-      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/5521166.jpg?itok=Kp8yaSq-",
-      "publishedAt": "2026-12-27T21:50:00.000Z"
-    },
-    {
       "id": "eb5f2570929aaf94",
       "sourceId": "athletiko",
       "title": "Τι ισχύει για Παναθηναϊκό και Ασπρίγια - Τα δεδομένα της υπόθεσης",
@@ -66,15 +57,6 @@
       "url": "https://monobala.gr/panathinaikos-senaria-apo-to-exoteriko-gia-asprigia/",
       "imageUrl": "https://monobala.gr/wp-content/uploads/2026/12/IMG_4484.jpeg",
       "publishedAt": "2026-12-27T21:17:36.000Z"
-    },
-    {
-      "id": "b0f3a017ad8fd5bb",
-      "sourceId": "sdna",
-      "title": "Το...χαρτάκι του Νίστρουπ για τον Γενάρη",
-      "summary": "Η νο1 μεταγραφική προτεραιότητα του Παναθηναϊκού...",
-      "url": "https://www.sdna.gr/podosfairo/1500507_tohartaki-toy-nistroyp-gia-ton-genari",
-      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/nistroupa.png?itok=CWcucABC",
-      "publishedAt": "2026-12-27T21:05:13.000Z"
     },
     {
       "id": "db3d10bd173a1390",
@@ -381,15 +363,6 @@
       "url": "https://www.gazzetta.gr/basketball/basket-league/2598456/paok-panathinaikos-pano-sti-mnimi-toy-patera-toy-giannaki",
       "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/paok_23.jpg?itok=x5Ko4iPq",
       "publishedAt": "2026-12-27T15:59:32.000Z"
-    },
-    {
-      "id": "c0d1d8a334eb9273",
-      "sourceId": "athletiko",
-      "title": "Το φοβερό κορεό του ΠΑΟΚ για τον Γιάννη και την ανιδιοτελή αγάπη του για την ομάδα (video)",
-      "summary": "Μια συγκινητική στιγμή εκτυλίχθηκε στο Παλατάκι πριν από την έναρξη της αναμέτρησης του ΠΑΟΚ με τον Παναθηναϊκό, για τη 12η αγωνιστική της GBL, ...",
-      "url": "https://www.athletiko.gr/to-fovero-koreo-toy-paok-gia-ton-mikro-giannaki-kai-tin-anidioteli-agapi-toy-gia-tin-omada-video-125026",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/image-MwBEq.jpg",
-      "publishedAt": "2026-12-27T15:47:00.000Z"
     },
     {
       "id": "05aa0f067e61b8cb",
