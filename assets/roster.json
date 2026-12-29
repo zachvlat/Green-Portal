@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T08:18:13.592Z",
+  "generatedAt": "2026-12-29T16:47:49.290Z",
   "generator": "scripts/build-roster.mjs",
   "notice": "Generated file. Do not edit by hand; run the build:roster npm script to refresh.",
   "sources": [

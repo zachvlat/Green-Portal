@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T08:18:13.195Z",
+  "generatedAt": "2026-12-29T16:47:48.485Z",
   "generator": "scripts/build-news.mjs",
   "notice": "Generated file. Do not edit by hand; run the build:news npm script to refresh.",
   "sources": [
@@ -7,28 +7,28 @@
       "id": "gazzetta",
       "name": "Gazzetta",
       "url": "https://www.gazzetta.gr",
-      "items": 38,
+      "items": 33,
       "ok": true
     },
     {
       "id": "sdna",
       "name": "SDNA",
       "url": "https://www.sdna.gr",
-      "items": 1,
+      "items": 2,
       "ok": true
     },
     {
       "id": "athletiko",
       "name": "Athletiko",
       "url": "https://www.athletiko.gr",
-      "items": 13,
+      "items": 7,
       "ok": true
     },
     {
       "id": "monobala",
       "name": "Monobala",
       "url": "https://monobala.gr",
-      "items": 36,
+      "items": 35,
       "ok": true
     },
     {
@@ -41,13 +41,193 @@
   ],
   "items": [
     {
-      "id": "825eef03749ec62f",
+      "id": "8a4c9418f7930cc4",
+      "sourceId": "gazzetta",
+      "title": "Παναθηναϊκός: Με Φρανσίσκο στην 12άδα κόντρα στη Φενέρμπαχτσε!",
+      "summary": "Δείτε την 12άδα του Ζέλικο Ομπράντοβιτς για την αναμέτρηση με τη Φενέρμπαχτσε (29/11, 19:45) στην οποία δίνει κανονικά το «παρών» ο Σιλβέν Φρανσίσκο!",
+      "url": "https://www.gazzetta.gr/basketball/euroleague/2598915/panathinaikos-me-fransisko-stin-12ada-kontra-sti-fenermpahtse",
+      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/obradovic_fransisco_eurokinissi.jpg?itok=NoHO50Pd",
+      "publishedAt": "2026-12-29T16:40:05.000Z"
+    },
+    {
+      "id": "fbecd6667336c4f4",
+      "sourceId": "sdna",
+      "title": "Με Φρανσίσκο η 12άδα του Παναθηναϊκού, χωρίς Λάρκιν η Φενέρμπαχτσε",
+      "summary": "Με τον Σιλβέν Φρανσίσκο κανονικά στην 12άδα του θα παραταχθεί ο Παναθηναϊκός στο παιχνίδι με τη Φενέρμπαχτσε. Εκτός για την τουρκική ομάδα ο Σέιν...",
+      "url": "https://www.sdna.gr/mpasket/1501128_me-fransisko-i-12ada-toy-panathinaikoy-horis-larkin-i-fenermpahtse",
+      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/Fransisco%20pao%207140722_0.jpg?itok=1LcQUJ6r",
+      "publishedAt": "2026-12-29T16:38:00.000Z"
+    },
+    {
+      "id": "9878e67d973e81a6",
+      "sourceId": "gazzetta",
+      "title": "Γιαννακόπουλος: «Μήπως να πάω κι εγώ στην Α2, να ονομαστώ Αναπτυξιακός Παναθηναϊκός»",
+      "summary": "Ο Δημήτρης Γιαννακόπουλος μέσω story στον προσωπικό του λογαριασμό στο Instagram, εξέφρασε κάποιες απορίες σχετικά με το πώς θα γίνει ο Παναθηναϊκός η πιο πετυχημένη ομάδα.",
+      "url": "https://www.gazzetta.gr/basketball/basket-league/2598913/giannakopoylos-mipos-na-pao-ki-ego-stin-a2-na-onomasto",
+      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-10/giannakopoulos_eurokinisi_2.jpg?itok=2MtyzExo",
+      "publishedAt": "2026-12-29T16:29:44.000Z"
+    },
+    {
+      "id": "949cef578479a8a2",
+      "sourceId": "sdna",
+      "title": "DPG: «Θέλω να γίνω η πιο πετυχημένη ομάδα, μήπως να πέσω στην Α2 και να ονομαστώ Αναπτυξιακός Παναθηναϊκός;»",
+      "summary": "Ο Δημήτρης Γιαννακόπουλος πήρε θέση για τα όσα συγκλονιστικά είδαν και πάλι το φως της δημοσιότητας αναφορικά με τους διαιτητές.",
+      "url": "https://www.sdna.gr/mpasket/1501123_dpg-thelo-na-gino-i-pio-petyhimeni-omada-mipos-na-peso-stin-a2-kai-na-onomasto",
+      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/dpg496_3.jpg?itok=a4h7BdZE",
+      "publishedAt": "2026-12-29T16:17:00.000Z"
+    },
+    {
+      "id": "144367b3a39296be",
       "sourceId": "athletiko",
-      "title": "«Δέκα εκατομμύρια ευρώ ζητάει η Κράσνονταρ από Παναθηναϊκό για Τσερνίκοφ, επτά είχε προσφέρει η ΑΕΚ»",
-      "summary": "Εξελίξεις στην υπόθεση της μεταγραφής του Αλεξάντρ Τσερνίκοφ θα δρομολογηθούν τις προσεχείς ημέρες στον Παναθηναϊκό, με την Κράσνονταρ μάλιστα να...",
-      "url": "https://www.athletiko.gr/deka-ekatommyria-eyro-zitaei-i-krasnontar-apo-panathinaiko-gia-tsernikof-epta-eiche-prosferei-i-aek-125315",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/screenshot-2026-12-29-095914.png?crop=2048,1152,0,0",
-      "publishedAt": "2026-12-29T08:00:00.000Z"
+      "title": "Γιαννακόπουλος: «Θέλω να γίνω η πιο πετυχημένη ομάδα, μήπως να πέσω στην Α2 και να ονομαστώ Αναπτυξιακός Παναθηναϊκός;»",
+      "summary": "Τις δικές του απορίες εξέφρασε ο Δημήτρης Γιαννακόπουλος, μέσα από τα social media.Ο ισχυρός άνδρας της ΚΑΕ Παναθηναϊκός αναφέρθηκε στο τριφύλλι, ...",
+      "url": "https://www.athletiko.gr/giannakopoylos-thelo-na-gino-i-pio-petychimeni-omada-mipos-na-peso-stin-a2-kai-na-onomasto-anaptyxiakos-panathinaikos-125400",
+      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/35/7007653.jpg?crop=1920,1080,0,69",
+      "publishedAt": "2026-12-29T16:09:00.000Z"
+    },
+    {
+      "id": "c133ea725d939969",
+      "sourceId": "monobala",
+      "title": "Η ΔΕΑΒ τιμώρησε τον Ηρακλή για το ματς με τον Παναθηναϊκό – Τι συνέβη με τους «πράσινους»",
+      "summary": "Η ΔΕΑΒ τιμώρησε τον Ηρακλή για τα επεισόδια στο ΟΑΚΑ στο ματς της 15ης αγωνιστικής, απαλλάσσοντας πλήρως τον Παναθηναϊκό",
+      "url": "https://monobala.gr/i-deav-timorise-ton-irakli-gia-to-mats-me-ton-panathinaiko-ti-synevi-me-tous-prasinous/",
+      "imageUrl": "https://monobala.gr/wp-content/uploads/2026/12/OAKA-1-1.jpg",
+      "publishedAt": "2026-12-29T15:14:04.000Z"
+    },
+    {
+      "id": "4a8ba3775d35d3a4",
+      "sourceId": "gazzetta",
+      "title": "ΔΕΑΒ: Πρόστιμο 20.000 ευρώ στον Ηρακλή, απαλλάχθηκε ο Παναθηναϊκός",
+      "summary": "Η ΔΕΑΒ τιμώρησε με 20.000 ευρώ πρόστιμο τον Ηρακλή για τα όσα έγιναν στον περιβάλλοντα χώρο του ΟΑΚΑ στο ματς με τον Παναθηναϊκό. Απαλλάχθηκαν οι «πράσινοι».",
+      "url": "https://www.gazzetta.gr/football/superleague/2598891/deab-prostimo-20000-eyro-ston-irakli-apallahthike-o-panathinaikos",
+      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/5512340_1.jpg?itok=mHsAjJp6",
+      "publishedAt": "2026-12-29T15:01:42.000Z"
+    },
+    {
+      "id": "29b628f2bf86b855",
+      "sourceId": "gazzetta",
+      "title": "Αθανασίου στο QnA του Παναθηναϊκού by Interwetten: «Υπάρχει σημείο επαφής του Παναθηναϊκού με Μπεμπά, πιθανό να πάρει και δεύτερο εξτρέμ»",
+      "summary": "Ο Νίκος Αθανασίου αναφέρθηκε στο QnA by Intwerwetten στη προσπάθεια του Παναθηναϊκού να αποκτήσει τον Φρέντι Μπεμπά και άφησε ανοιχτό το ενδεχόμενο μεταγραφής και δεύτερου εξτρέμ. Τι ισχύει για Βέντελ και τα υπόλοιπα ονόματα.",
+      "url": "https://www.gazzetta.gr/football/superleague/2598850/athanasioy-sto-qna-toy-panathinaikoy-interwetten-yparhei-simeio-epafis",
+      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/freddymbemba-1200x675_1.jpg?itok=xkDLUAAx",
+      "publishedAt": "2026-12-29T13:20:01.000Z"
+    },
+    {
+      "id": "6f2807f5806289a8",
+      "sourceId": "athletiko",
+      "title": "Το βασικό δίλημμα των Νίστρουπ και Κοτσόλη για τον κεντρικό χαφ που θα πάρει ο Παναθηναϊκός",
+      "summary": "Εάν υπάρχει ένα και μόνο δίλημμα στο εφετινό, χειμερινό, μεταγραφικό «παράθυρο» για τον Παναθηναϊκό, αυτό έχει να κάνει ως επί το πλείστον με τα ...",
+      "url": "https://www.athletiko.gr/to-vasiko-dilimma-ton-nistroyp-kai-kotsoli-gia-ton-kentriko-chaf-poy-tha-parei-o-panathinaikos-125316",
+      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/5241797.jpg?crop=2048,1152,0,0",
+      "publishedAt": "2026-12-29T13:15:00.000Z"
+    },
+    {
+      "id": "0ee333d5cec2a760",
+      "sourceId": "athletiko",
+      "title": "Με Ναν ηγέτη αλώνει την Πόλη ο Παναθηναϊκός, με Super Ενισχυμένη στο 3.70* στη Superbet!",
+      "summary": "Τα Χριστούγεννα μπορεί να πέρασαν, όμως τα δώρα στη Superbet συνεχίζονται! Η EuroLeague φοράει τα γιορτινά της και το πρόγραμμα ...",
+      "url": "https://www.athletiko.gr/me-nan-igeti-alonei-tin-poli-o-panathinaikos-me-super-enischymeni-sto-3-70-sti-superbet-125363",
+      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/panathinaikos-bc-rH66U.png",
+      "publishedAt": "2026-12-29T13:09:00.000Z"
+    },
+    {
+      "id": "cbd3f773e7e67cc8",
+      "sourceId": "monobala",
+      "title": "Παναθηναϊκός: Μεταγραφικό «ρεβεγιόν» με Μπεμπά – Θέλει να τον κλείσει πριν την Πρωτοχρονιά!",
+      "summary": "Ο Κογκολέζος άσος έχει αυτή τη στιγμή το προβάδισμα για να φορέσει την πράσινη φανέλα.",
+      "url": "https://monobala.gr/panathinaikos-metagrafiko-revegion-me-beba-thelei-na-ton-kleisei-prin-tin-protochronia/",
+      "imageUrl": "https://monobala.gr/wp-content/uploads/2026/12/Mbemba.png",
+      "publishedAt": "2026-12-29T12:45:10.000Z"
+    },
+    {
+      "id": "5e1b5b54a955be50",
+      "sourceId": "gazzetta",
+      "title": "Παναθηναϊκός: Στην Πόλη ο Φρανσίσκο",
+      "summary": "Ο Σιλβέν Φρανσίσκο ταξίδεψε στην Κωνσταντινούπολη. Δεν είναι ακόμη σίγουρη η συμμετοχή του στο παιχνίδι με τη Φενέρμπαχτσε.",
+      "url": "https://www.gazzetta.gr/basketball/euroleague/2598842/panathinaikos-stin-poli-o-fransisko",
+      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-11/francisco-eurokinissi_4.jpg?itok=cU0mZymR",
+      "publishedAt": "2026-12-29T12:27:23.000Z"
+    },
+    {
+      "id": "ff444813c7bfaa8e",
+      "sourceId": "athletiko",
+      "title": "Στην Πόλη ο Φρανσίσκο με τον Παναθηναϊκό, τελευταία στιγμή κρίνεται η συμμετοχή με Φενέρμπαχτσε",
+      "summary": "Ο Παναθηναϊκός ολοκλήρωσε την προετοιμασία του στην Πόλη για την αναμέτρηση με την Φενέρμπαχτσε, με τον Σιλβέν Φρανσίσκο να ταξιδεύει κανονικά και να ...",
+      "url": "https://www.athletiko.gr/stin-poli-o-fransisko-me-ton-panathinaiko-teleytaia-stigmi-krinetai-i-symmetochi-me-fenermpachtse-125343",
+      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/48/7201582-jRyAa.jpg?crop=2048,1152,0,0",
+      "publishedAt": "2026-12-29T12:23:00.000Z"
+    },
+    {
+      "id": "7aaa91ee69e8b83d",
+      "sourceId": "athletiko",
+      "title": "Ο Γεωργάτος έκανε καριέρα στον Ολυμπιακό, αλλά είχε ίνδαλμα παίκτη του Παναθηναϊκού",
+      "summary": "Όσοι πρόλαβαν τον Γρηγόρη Γεωργάτο να αγωνίζεται στην Ελλάδα, έχουν συνδέσει το όνομά του με τον Ολυμπιακό με τον οποίο κέρδισε συνολικά 7 ...",
+      "url": "https://www.athletiko.gr/o-georgatos-ekane-kariera-ston-olympiako-alla-eiche-indalma-paikti-toy-panathinaikoy-125350",
+      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/georgatos.png?crop=1633,919,19,0",
+      "publishedAt": "2026-12-29T11:43:00.000Z"
+    },
+    {
+      "id": "390a23efc7db72c1",
+      "sourceId": "gazzetta",
+      "title": "Παναθηναϊκός: Ολοκληρώθηκε το πρωινό... ξεμούδιασμα στην Πόλη",
+      "summary": "Ο Παναθηναϊκός κοντράρεται με τη Φενέρμπαχτσε στην Κωνσταντινούπολη (29/12, 19:45, LIVE στο Gazzetta) για την 20η αγωνιστική της EuroLeague. Οι Πράσινοι ολοκλήρωσαν την πρωινή... ρουτίνα, λίγες ώρες πριν το τζάμπολ.",
+      "url": "https://www.gazzetta.gr/basketball/euroleague/2598835/panathinaikos-oloklirothike-proino-xemoydiasma-stin-poli",
+      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/sloukas_1.jpg?itok=hipBFmoO",
+      "publishedAt": "2026-12-29T11:42:57.000Z"
+    },
+    {
+      "id": "293627a8de7be061",
+      "sourceId": "athletiko",
+      "title": "«Ο Παναθηναϊκός παρακολουθεί την περίπτωση του Ντένις Μαν»",
+      "summary": "Συνεχίζονται τα δημοσιεύματα στο εξωτερικό όσον αφορά την μεταγραφική ενίσχυση του Παναθηναϊκού κατά τη διάρκεια της χειμερινής μεταγραφικής ...",
+      "url": "https://www.athletiko.gr/o-panathinaikos-parakoloythei-tin-periptosi-toy-ntenis-man-125349",
+      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/screenshot-2026-12-29-133433.png?crop=1339,754,0,0",
+      "publishedAt": "2026-12-29T11:36:00.000Z"
+    },
+    {
+      "id": "6a161d3cfa1ea44b",
+      "sourceId": "athletiko",
+      "title": "«Καμπάνα» δύο αγωνιστικών στον Αϊτόρ - Χάνει και Παναθηναϊκό",
+      "summary": "Γνωστές έγιναν οι ποινές των Αϊτόρ και Χουλιάν Μπαρτόλο, οι οποίοι αντίκρισαν την κόκκινη κάρτα στην αναμέτρηση του ΟΦΗ - Αστέρας AKTOR στο ...",
+      "url": "https://www.athletiko.gr/kampana-dyo-agonistikon-ston-aitor-chanei-kai-panathinaiko-125346",
+      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/7219656.JPG?crop=2048,1152,0,0",
+      "publishedAt": "2026-12-29T11:19:00.000Z"
+    },
+    {
+      "id": "10051dbb962c70bc",
+      "sourceId": "monobala",
+      "title": "«Στη λίστα του Παναθηναϊκού ο Ντένις Μαν» – Τι λένε οι Ιταλοί",
+      "summary": "Το «τριφύλλι» παρακολουθεί τον 28χρονο Ρουμάνο δεξιό εξτρέμ της Αϊντχόφεν",
+      "url": "https://monobala.gr/sti-lista-tou-panathinaikou-o-ntenis-man-ti-lene-oi-italoi/",
+      "imageUrl": "https://monobala.gr/wp-content/uploads/2026/12/DENIS-MAN.jpg",
+      "publishedAt": "2026-12-29T11:02:25.000Z"
+    },
+    {
+      "id": "d2adef3437c28b9c",
+      "sourceId": "gazzetta",
+      "title": "Παναθηναϊκός: Εξετάζει τον Οκόλι το «τριφύλλι»",
+      "summary": "Η περίπτωση του Κέιλεμπ Οκόλι έχει πέσει στο τραπέζι για τον Παναθηναϊκό για την ενίσχυση της αμυντικής του γραμμής.",
+      "url": "https://www.gazzetta.gr/football/superleague/2598821/exetazei-ton-okoli-o-panathinaikos-symfona-me-dimosieymata",
+      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/okoli.jpg?itok=nf8fsLeA",
+      "publishedAt": "2026-12-29T10:34:03.000Z"
+    },
+    {
+      "id": "209359cf64948659",
+      "sourceId": "monobala",
+      "title": "Παναθηναϊκός: «Στο ραντάρ ο Οκόλι της Λέστερ»",
+      "summary": "Οι άνθρωποι του «τριφυλλιού» πραγματοποίησαν διερευνητική κρούση για την περίπτωση του 25χρονου",
+      "url": "https://monobala.gr/panathinaikos-sto-rantar-o-okoli-tis-lester/",
+      "imageUrl": "https://monobala.gr/wp-content/uploads/2026/12/okoli.jpg",
+      "publishedAt": "2026-12-29T09:26:09.000Z"
+    },
+    {
+      "id": "106b52c0cb2eb9a9",
+      "sourceId": "monobala",
+      "title": "Τόσα ζητάει η Κράσνονταρ από τον Παναθηναϊκό για Τσερνίκοφ – Το ποσό που είχε προσφέρει η ΑΕΚ",
+      "summary": "Σε τροχιά εξελίξεων αναμένεται να μπει τις επόμενες ημέρες η υπόθεση του Ρώσου χαφ",
+      "url": "https://monobala.gr/tosa-zitaei-i-krasnontar-apo-ton-panathinaiko-gia-tsernikof-to-poso-pou-eiche-prosferei-i-aek/",
+      "imageUrl": "https://monobala.gr/wp-content/uploads/2026/12/cernikov.jpg",
+      "publishedAt": "2026-12-29T08:20:48.000Z"
     },
     {
       "id": "cd116c49ab9149f7",
@@ -59,42 +239,6 @@
       "publishedAt": "2026-12-29T07:52:55.000Z"
     },
     {
-      "id": "8bed7417d3d0efb2",
-      "sourceId": "athletiko",
-      "title": "Οι απουσίες στο ματς της Φενέρ με τον Παναθηναϊκό - Το ιατρικό δελτίο της EuroLeague",
-      "summary": "Ο Παναθηναϊκός αντιμετωπίζει την Φενέρμπαχτσε στην Πόλη και το ματς αυτό είναι το μεγαλύτερο challenge της σεζόν για τον Ζέλικο Ομπράντοβιτς και τους ...",
-      "url": "https://www.athletiko.gr/oi-apoysies-sto-mats-tis-fener-me-ton-panathinaiko-to-iatriko-deltio-tis-euroleague-125310",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/5362842.jpg?crop=2048,1152,0,0",
-      "publishedAt": "2026-12-29T07:23:00.000Z"
-    },
-    {
-      "id": "2c205d8c8b9bd2cd",
-      "sourceId": "athletiko",
-      "title": "«Πάγωσε» η μεταγραφή του Παλάσιος στην Μπόκα Τζούνιορς - Τι αναφέρουν στην Αργεντινή για τον Παναθηναϊκό",
-      "summary": "Νέα δεδομένα διαμορφώνονται στην υπόθεση του Τιάγκο Παλάσιος, ο οποίος βρίσκεται στο μεταγραφικό ραντάρ του Παναθηναϊκού, καθώς οι διαπραγματεύσεις ...",
-      "url": "https://www.athletiko.gr/pagose-i-metagrafi-toy-palasios-stin-mpoka-tzoyniors-ti-anaferoyn-stin-argentini-gia-ton-panathinaiko-125309",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/21/imago1070122930.jpg",
-      "publishedAt": "2026-12-29T07:15:00.000Z"
-    },
-    {
-      "id": "b92208dc0878fa9d",
-      "sourceId": "athletiko",
-      "title": "Γιατί ο Παναθηναϊκός επέλεξε τον Εμπεμπά και τι «βλέπουν» σ’ αυτόν Νίστρουπ και Κοτσόλης",
-      "summary": "Στη χώρα όπου οι περισσότεροι... εντυπωσιάζονται (μόνο) από «βαριά» βιογραφικά και πολλές φορές δεν επικεντρώνονται στην ουσία, δεν προκαλεί εντύπωση ...",
-      "url": "https://www.athletiko.gr/giati-o-panathinaikos-epelexe-ton-empempa-kai-ti-vlepoyn-s-ayton-nistroyp-kai-kotsolis-125303",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/imago1087357279h.jpg?crop=2046,1151,0,87",
-      "publishedAt": "2026-12-29T07:15:00.000Z"
-    },
-    {
-      "id": "c5d4b46fa6636094",
-      "sourceId": "sdna",
-      "title": "Δοκιμασία στην Πόλη για τον Παναθηναϊκό κόντρα στην Φενέρ",
-      "summary": "O Παναθηναϊκός αντιμετωπίζει στην Πόλη την Φενέρ (19:45) για την 20η αγωνιστική της Euroleague, με τους «πράσινους» να θέλουν να επιστρέψουν στις...",
-      "url": "https://www.sdna.gr/mpasket/1500856_dokimasia-stin-poli-gia-ton-panathinaiko-kontra-stin-fener",
-      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/7221919-%281%29_190125.jpg?itok=WE3wnK9z",
-      "publishedAt": "2026-12-29T06:32:00.000Z"
-    },
-    {
       "id": "3184f56dadeaf441",
       "sourceId": "gazzetta",
       "title": "Φενέρμπαχτσε - Παναθηναϊκός: Πού θα δείτε το ματς",
@@ -102,33 +246,6 @@
       "url": "https://www.gazzetta.gr/basketball/euroleague/2598772/fenermpahtse-panathinaikos-poy-tha-deite-mats",
       "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-11/lessort-intime_0.jpg?itok=SlLEjz1S",
       "publishedAt": "2026-12-29T06:13:37.000Z"
-    },
-    {
-      "id": "5cc80853ecb52dcf",
-      "sourceId": "athletiko",
-      "title": "«Ερωτηματικό» η συμμετοχή του Φρανσίσκο στο ματς του Παναθηναϊκού με την Φενέρμπαχτσε",
-      "summary": "Ο Σιλβέν Φρανσίσκο δεν έδωσε το «παρών» στο παιχνίδι του Παναθηναϊκού με τον ΠΑΟΚ στο Παλατάκι (27/12, 75-76), καθώς έλαβε ειδική άδεια από την ομάδα,...",
-      "url": "https://www.athletiko.gr/erotimatiko-i-symmetochi-toy-fransisko-sto-mats-toy-panathinaikoy-me-tin-fenermpachtse-125298",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/7210908.jpg?crop=2048,1152,0,0",
-      "publishedAt": "2026-12-29T06:10:00.000Z"
-    },
-    {
-      "id": "850816849f9d7554",
-      "sourceId": "athletiko",
-      "title": "Φενέρμπαχτσε - Παναθηναϊκός: Η ώρα και το κανάλι της αναμέτρησης",
-      "summary": "Ο Παναθηναϊκός με παρακαταθήκη τη νίκη στο «Παλατάκι» θέλει να επανέλθει στα θετικά αποτελέσματα στην EuroLeague, έπειτα από την ήττα στα Εμιράτα...",
-      "url": "https://www.athletiko.gr/fenermpachtse-panathinaikos-i-ora-kai-to-kanali-tis-anametrisis-125231",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/7220201.JPG",
-      "publishedAt": "2026-12-29T05:20:00.000Z"
-    },
-    {
-      "id": "38f5973e926a4d8a",
-      "sourceId": "athletiko",
-      "title": "ΠΑΟΚ - Μπαχτσεσεχίρ: Η ώρα και το κανάλι του αγώνα",
-      "summary": "Ο ΠΑΟΚ καλείται να αφήσει πίσω του την οριακή εντός έδρας ήττα από τον Παναθηναϊκό και στρέφει την προσοχή του στις ευρωπαϊκές του υποχρεώσεις για το ...",
-      "url": "https://www.athletiko.gr/paok-mpachtsesechir-i-ora-kai-to-kanali-toy-agona-125226",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/47/7174659.jpg?crop=2048,1152,2,0",
-      "publishedAt": "2026-12-29T05:10:00.000Z"
     },
     {
       "id": "7ea02de75af18268",
@@ -149,15 +266,6 @@
       "publishedAt": "2026-12-28T21:44:35.000Z"
     },
     {
-      "id": "3c47a1b58d5b8bd2",
-      "sourceId": "athletiko",
-      "title": "Ο Παναθηναϊκός φουλάρει για να κάνει δικό του τον Φρέντι Εμπεμπά μέσα στα επόμενα 24ωρα!",
-      "summary": "Ο Φρέντι Εμπεμπά είναι ξεκάθαρα ο Νο1 στόχος του Παναθηναϊκού για τη θέση του αριστερού εξτρέμ κι αυτό δεν είναι κάτι που... προέκυψε τις τελευταίες ...",
-      "url": "https://www.athletiko.gr/o-panathinaikos-foylarei-gia-na-kanei-diko-toy-ton-frenti-empempa-mesa-sta-epomena-24ora-125291",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/imago1086161955h.jpg?crop=2048,1151,0,107",
-      "publishedAt": "2026-12-28T21:20:00.000Z"
-    },
-    {
       "id": "4f6abebad191e132",
       "sourceId": "gazzetta",
       "title": "Ο Παναθηναϊκός δεν ψάχνει για... Μεσσίες στη πιο κρίσιμη μεταγραφική χειμερινή περίοδο!",
@@ -165,15 +273,6 @@
       "url": "https://www.gazzetta.gr/football/superleague/2598708/o-panathinaikos-den-psahnei-gia-messies-sti-pio-krisimi-metagrafiki",
       "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/5513061.jpg?itok=hwO9K72p",
       "publishedAt": "2026-12-28T20:59:40.000Z"
-    },
-    {
-      "id": "739687bef7b02789",
-      "sourceId": "athletiko",
-      "title": "Η Κράσνονταρ βρήκε τον αντικαταστάτη του Τσερνίκοφ, αν καταλήξει στον Παναθηναϊκό",
-      "summary": "Εξελίξεις στην υπόθεση της μεταγραφής του Αλεξάντρ Τσερνίκοφ θα δρομολογηθούν τις προσεχείς ημέρες στον Παναθηναϊκό, με την Κράσνονταρ μάλιστα να...",
-      "url": "https://www.athletiko.gr/i-krasnontar-vrike-ton-antikatastati-toy-tsernikof-an-katalixei-ston-panathinaiko-125288",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/35/imago1070109984.jpg?crop=2048,1152,0,40",
-      "publishedAt": "2026-12-28T19:50:00.000Z"
     },
     {
       "id": "56fbaa3c4c0c31cd",
@@ -194,33 +293,6 @@
       "publishedAt": "2026-12-28T19:36:43.000Z"
     },
     {
-      "id": "f63dec053b440e23",
-      "sourceId": "athletiko",
-      "title": "Λεσόρ: «Πρέπει να είμαστε επιθετικοί στην άμυνα και να... χαλάσουμε τον ρυθμό τους»",
-      "summary": "Ο Παναθηναϊκός ετοιμάζεται για μια ακόμα εκτός έδρας επικίνδυνη αποστολή, αυτή τη φορά απέναντι στη Φενέρμπαχτσε, στο πλαίσιο της 20ης αγωνιστικής της...",
-      "url": "https://www.athletiko.gr/lesor-prepei-na-eimaste-epithetikoi-stin-amyna-kai-na-chalasoyme-ton-rythmo-toys-125282",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/43/7113636.jpg?crop=2048,1152,0,0",
-      "publishedAt": "2026-12-28T18:35:00.000Z"
-    },
-    {
-      "id": "5498060781489238",
-      "sourceId": "athletiko",
-      "title": "Ομπράντοβιτς: «Γνωρίζουμε τον τρόπο που παίζει η Φενέρμπαχτσε - Σπουδαίος προπονητής ο Γιασικεβίτσιους»",
-      "summary": "Ο Παναθηναϊκός ετοιμάζεται για μια ακόμα μεγάλη εκτός έδρας μάχη, αυτή τη φορά κόντρα στη Φενέρμπαχτσε, στο πλαίσιο της 20ης αγωνιστικής της κορυφαίας...",
-      "url": "https://www.athletiko.gr/omprantovits-gnorizoyme-ton-tropo-poy-paizei-i-fenermpachtse-spoydaios-proponitis-o-giasikevitsioys-125279",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/7216212.JPG?crop=2048,1152,0,0",
-      "publishedAt": "2026-12-28T18:25:00.000Z"
-    },
-    {
-      "id": "13028433b317ceb1",
-      "sourceId": "athletiko",
-      "title": "Η απάντηση Φασούλα για τα συνθήματα εναντίον του στο ΠΑΟΚ-Παναθηναϊκός (video)",
-      "summary": "Ο Παναγιώτης Φασούλας ήταν καλεσμένος στο MEGA NEWS, ανοίγοντας τα χαρτιά του για την επόμενη μέρα της ΕΟΚ, της οποίας ψηφίστηκε πρόεδρος, αλλά και ...",
-      "url": "https://www.athletiko.gr/i-apantisi-fasoyla-gia-ta-synthimata-enantion-toy-sto-paok-panathinaikos-video-125278",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/7215149.JPG?crop=2048,1152,0,0",
-      "publishedAt": "2026-12-28T18:20:00.000Z"
-    },
-    {
       "id": "e2c4c5a930fe3adf",
       "sourceId": "monobala",
       "title": "Παναθηναϊκός: Στον Πένια αρέσει αυτό που ζει στην Ελλάδα",
@@ -228,15 +300,6 @@
       "url": "https://monobala.gr/panathinaikos-ston-penia-aresei-afto-pou-zei-stin-ellada/",
       "imageUrl": "https://monobala.gr/wp-content/uploads/2026/11/pen.jpg",
       "publishedAt": "2026-12-28T18:08:47.000Z"
-    },
-    {
-      "id": "b51a8330afa08c29",
-      "sourceId": "athletiko",
-      "title": "Γιασικεβίτσιους: «Aπό τις πιο ταλαντούχες ομάδες της EuroLeague ο Παναθηναϊκός»",
-      "summary": "Ο Σαρούνας Γιασικεβίτσιους τοποθετήθηκε για τη μεγάλη αναμέτρηση της Φενέρμπαχτσε με τον Παναθηναϊκό (29/12, 19:45), στο πλαίσιο της 20ής αγωνιστικής ...",
-      "url": "https://www.athletiko.gr/giasikevitsioys-apo-tis-pio-talantoyches-omades-tis-euroleague-o-panathinaikos-125277",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/31/6896767.jpg?crop=2048,1152,0,0",
-      "publishedAt": "2026-12-28T18:05:00.000Z"
     },
     {
       "id": "4f6021cdcb1bb80c",
@@ -500,60 +563,6 @@
       "publishedAt": "2026-12-27T18:21:10.000Z"
     },
     {
-      "id": "235f2ad05a4228ec",
-      "sourceId": "gazzetta",
-      "title": "Ομπράντοβιτς: «Είμαστε άλλη ομάδα χωρίς τον Ναν, αξίζαμε τη νίκη»",
-      "summary": "Ο Ζέλιμιρ Ομπράντοβιτς στάθηκε στη νίκη που πήρε ο Παναθηναϊκός, παρά τα προβλήματα του, στην έδρα του ΠΑΟΚ, τονίζοντας ότι αυτή ήρθε άξια.",
-      "url": "https://www.gazzetta.gr/basketball/basket-league/2598519/omprantobits-eimaste-alli-omada-horis-ton-nan-axizame-ti-niki",
-      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/5520973_1.jpg?itok=EX0QqSTw",
-      "publishedAt": "2026-12-27T18:20:49.000Z"
-    },
-    {
-      "id": "462ae328079c36a4",
-      "sourceId": "gazzetta",
-      "title": "Μενέτι: «Πρέπει να επικεντρωθούμε στο ματς με την Μπαχτσεσεχίρ»",
-      "summary": "Οι δηλώσεις του Μαξ Μενέτι στη flash interview του αγώνα του ΠΑΟΚ με τον Παναθηναϊκό στο «Παλατάκι» της Πυλαίας.",
-      "url": "https://www.gazzetta.gr/basketball/basket-league/2598517/meneti-prepei-na-epikentrothoyme-sto-mats-me-tin-mpahtsesehir",
-      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/meneti_eurokinissi.jpg?itok=TA1rAymv",
-      "publishedAt": "2026-12-27T18:07:48.000Z"
-    },
-    {
-      "id": "6254d25319546919",
-      "sourceId": "gazzetta",
-      "title": "ΠΑΟΚ - Παναθηναϊκός 75-76: Τα highlights του αγώνα",
-      "summary": "Δείτε τις καλύτερες φάσεις από το ντέρμπι ΠΑΟΚ - Παναθηναϊκός.",
-      "url": "https://www.gazzetta.gr/basketball/basket-league/2598509/paok-panathinaikos-75-76-ta-highlights-toy-agona",
-      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/7221931_1.jpg?itok=tEEcPc82",
-      "publishedAt": "2026-12-27T17:58:33.000Z"
-    },
-    {
-      "id": "33b651fb0e311dc0",
-      "sourceId": "gazzetta",
-      "title": "Ομπράντοβιτς: «Νιώθω περήφανος για τους παίκτες μου, αξίζαμε τη νίκη»",
-      "summary": "Όσα είπε ο Ζέλικο Ομπράντοβιτς μετά τη νίκη του Παναθηναϊκού στο ντέρμπι με τον ΠΑΟΚ.",
-      "url": "https://www.gazzetta.gr/basketball/basket-league/2598507/omprantobits-niotho-perifanos-gia-toys-paiktes-moy-axizame-ti-niki",
-      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/obradovic-eurokinissi_11.jpg?itok=dFzXOPjU",
-      "publishedAt": "2026-12-27T17:57:52.000Z"
-    },
-    {
-      "id": "b33e255813347e46",
-      "sourceId": "gazzetta",
-      "title": "ΠΑΟΚ-Παναθηναϊκός 75-76: Απέδρασαν με Σλούκα οι πράσινοι",
-      "summary": "Σε ένα παιχνίδι με απίστευτο φινάλε και μια απόφαση του Πιτσίλκα που έφερε... πολλές αντιδράσεις, ο Παναθηναϊκός πήρε διπλό πρωτιάς, με 75-76 επί του ΠΑΟΚ.",
-      "url": "https://www.gazzetta.gr/basketball/basket-league/2598491/paok-panathinaikos-75-76-apedrasan-me-sloyka-oi-prasinoi",
-      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/7221965_1.jpg?itok=5yRUOsjy",
-      "publishedAt": "2026-12-27T17:46:23.000Z"
-    },
-    {
-      "id": "b96851728ea24a00",
-      "sourceId": "gazzetta",
-      "title": "ΠΑΟΚ - Παναθηναϊκός: Αποβλήθηκε ο Τρινκιέρι και ξεσήκωσε τον κόσμο",
-      "summary": "Ο Αντρέα Τρινκιέρι αποβλήθηκε με δεύτερη τεχνική ποινή και ξεσήκωσε τον κόσμο του ΠΑΟΚ κατά την αποχώρησή του για τα αποδυτήρια.",
-      "url": "https://www.gazzetta.gr/basketball/basket-league/2598489/paok-panathinaikos-apoblithike-o-trinkieri-kai-xesikose-ton-koosmo",
-      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/trinchieri-eurokinissi_5.jpg?itok=Fwy7SxK8",
-      "publishedAt": "2026-12-27T17:43:09.000Z"
-    },
-    {
       "id": "a2707398dd27f907",
       "sourceId": "monobala",
       "title": "ΠΑΟΚ και Παναθηναϊκός στο top-30 του Conference League – Πού βρίσκονται στη σχετική λίστα",
@@ -561,60 +570,6 @@
       "url": "https://monobala.gr/paok-kai-panathinaikos-sto-top-30-tou-conference-league-pou-vriskontai-sti-schetiki-lista/",
       "imageUrl": "https://monobala.gr/wp-content/uploads/2026/12/%CE%A0%CE%91%CE%9F%CE%9A-%CE%A0%CE%B1%CE%BD%CE%B1%CE%B8%CE%B7%CE%BD%CE%B1%CF%8A%CE%BA%CF%8C%CF%82-3.jpg",
       "publishedAt": "2026-12-27T16:41:33.000Z"
-    },
-    {
-      "id": "41c94272bf59c87f",
-      "sourceId": "gazzetta",
-      "title": "ΠΑΟΚ - Παναθηναϊκός: Ασταμάτητος Ναν στο ημίχρονο, κονσέρτο για «πράσινα» πολυβόλα με 9/14 τρίποντα",
-      "summary": "Ο Παναθηναϊκός έχει «βομβαρδίσει» το καλάθι του ΠΑΟΚ στο πρώτο ημίχρονο του αγώνα στην Πυλαία, με τον Κέντρικ Ναν να έχει φτάσει στους 18 πόντους.",
-      "url": "https://www.gazzetta.gr/basketball/basket-league/2598466/paok-panathinaikos-astamatitos-nan-sto-imihrono-konserto-gia",
-      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/nunn_intime_2.jpg?itok=efHQyGqK",
-      "publishedAt": "2026-12-27T16:30:13.000Z"
-    },
-    {
-      "id": "ea6e3627ca808afa",
-      "sourceId": "gazzetta",
-      "title": "Conference League: Στις ομάδες με τους περισσότερους βαθμούς οι ΠΑΟΚ και Παναθηναϊκός",
-      "summary": "ΠΑΟΚ και Παναθηναϊκός βρίσκονται στο top-30 των ομάδων του Conference League.",
-      "url": "https://www.gazzetta.gr/football/europa-conference-league/2598464/conference-league-stis-omades-me-toys-perissoteroys",
-      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/paok_intime.jpg?itok=io7vqX1u",
-      "publishedAt": "2026-12-27T16:20:09.000Z"
-    },
-    {
-      "id": "f68474cb966953e3",
-      "sourceId": "gazzetta",
-      "title": "ΠΑΟΚ - Παναθηναϊκός: Το εντυπωσιακό κάρφωμα του Άντερσον",
-      "summary": "Ο Τζάστιν Άντερσον πρόσφερε ένα από τα Highlights του ΠΑΟΚ - Παναθηναϊκός με τρομερό κάρφωμα.",
-      "url": "https://www.gazzetta.gr/basketball/basket-league/2598460/paok-panathinaikos-entyposiako-karfoma-toy-anterson",
-      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/alexanderkarfoma.jpg?itok=LJu6zacd",
-      "publishedAt": "2026-12-27T16:08:38.000Z"
-    },
-    {
-      "id": "3405d25441139b92",
-      "sourceId": "gazzetta",
-      "title": "ΠΑΟΚ - Παναθηναϊκός: Το κορεό στη μνήμη του πατέρα του Γιαννάκη",
-      "summary": "Το κορεό των φιλάθλων του ΠΑΟΚ στη μνήμη του Λουκά Μήγιου, πατέρα του Γιαννάκη, που έχασε τη ζωή του στις 14 Οκτωβρίου 2025, σε ηλικία 71 ετών.",
-      "url": "https://www.gazzetta.gr/basketball/basket-league/2598456/paok-panathinaikos-pano-sti-mnimi-toy-patera-toy-giannaki",
-      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/paok_23.jpg?itok=x5Ko4iPq",
-      "publishedAt": "2026-12-27T15:59:32.000Z"
-    },
-    {
-      "id": "05aa0f067e61b8cb",
-      "sourceId": "gazzetta",
-      "title": "ΠΑΟΚ - Παναθηναϊκός: Η θερμή αγκαλιά του Ομπράντοβιτς με τον Καλάθη",
-      "summary": "Ο Ομπράντοβιτς και ο Καλάθης είχαν μία θερμή συνάντηση πριν από την έναρξη του ΠΑΟΚ - Παναθηναϊκός.",
-      "url": "https://www.gazzetta.gr/basketball/basket-league/2598448/paok-panathinaikos-i-thermi-agkalia-toy-omprantobits-me-ton",
-      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/obradovic_calathes.jpg?itok=JqJ2TgJl",
-      "publishedAt": "2026-12-27T15:37:05.000Z"
-    },
-    {
-      "id": "3e3950d67f54b0f2",
-      "sourceId": "gazzetta",
-      "title": "ΠΑΟΚ: 12άδα με το 15χρονο Χαραλαμπίδη για πρώτη φορά",
-      "summary": "O Γιώργος Χαραλαμπίδης συμμετέχει για πρώτη φορά σε 12άδα του ΠΑΟΚ, πριν κλείσει καν τα 16, με τον Αντρέα Τρινκιέρι να τον υπολογίζει για το ντέρμπι με τον Παναθηναϊκό.",
-      "url": "https://www.gazzetta.gr/basketball/basket-league/2598426/paok-12ada-me-15hrono-haralampidi-gia-proti-fora",
-      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/790208462_18619326250014864_735171640671068395_n_1.jpg?itok=pwZSvHH7",
-      "publishedAt": "2026-12-27T14:24:49.000Z"
     },
     {
       "id": "68869370e07461b0",
@@ -777,60 +732,6 @@
       "url": "https://monobala.gr/protos-kai-sti-vathmologia-ton-nterbi-o-panathinaikos/",
       "imageUrl": "https://monobala.gr/wp-content/uploads/2026/12/PAO-4.jpg",
       "publishedAt": "2026-12-24T18:20:39.000Z"
-    },
-    {
-      "id": "979ff7da0486e42b",
-      "sourceId": "monobala",
-      "title": "Super League: Η φανέλα του Παναθηναϊκού συγκεντρώνει την υψηλότερη προσφορά στις φιλανθρωπικές δημοπρασίες",
-      "summary": "Σε εξέλιξη η ξεχωριστή πρωτοβουλία της Super League με τις υπογεγραμμένες φανέλες των ομάδων του πρωταθλήματος και της Εθνικής Ελλάδας",
-      "url": "https://monobala.gr/super-league-i-fanela-tou-panathinaikou-sygkentronei-tin-ypsiloteri-prosfora-stis-filanthropikes-dimoprasies/",
-      "imageUrl": "https://monobala.gr/wp-content/uploads/2026/12/7212045-1.jpg",
-      "publishedAt": "2026-12-24T12:02:03.000Z"
-    },
-    {
-      "id": "3b9b31560bbc4ca8",
-      "sourceId": "monobala",
-      "title": "Παναθηναϊκός: Στις 26 Ιανουαρίου η μεγάλη εκδήλωση για το νέο γήπεδο στον Βοτανικό",
-      "summary": "Στις 19:08, στη Στέγη του Ιδρύματος Ωνάση, θα πραγματοποιηθεί η ξεχωριστή βραδιά που ετοιμάζει ο Παναθηναϊκός για το νέο του σπίτι",
-      "url": "https://monobala.gr/panathinaikos-stis-26-ianouariou-i-megali-ekdilosi-gia-to-neo-gipedo-ston-votaniko/",
-      "imageUrl": "https://monobala.gr/wp-content/uploads/2024/05/votanikos-2.jpg",
-      "publishedAt": "2026-12-24T09:34:45.000Z"
-    },
-    {
-      "id": "2c8976f217845b9b",
-      "sourceId": "monobala",
-      "title": "Παναθηναϊκός: Ιανουάριος-«φωτιά» με εκτός έδρας δοκιμασίες, Κύπελλο και ντέρμπι!",
-      "summary": "Ο πρώτος μήνα του 2027 έχει σημαντικές αναμετρήσεις για το «τριφύλλι»",
-      "url": "https://monobala.gr/panathinaikos-ianouarios-fotia-me-ektos-edras-dokimasies-kypello-kai-nterbi/",
-      "imageUrl": "https://monobala.gr/wp-content/uploads/2026/12/Dessers.jpg",
-      "publishedAt": "2026-12-24T09:13:45.000Z"
-    },
-    {
-      "id": "7cd59321f689eccd",
-      "sourceId": "monobala",
-      "title": "Ατσέρμπι: Αποκάλυψε πρόταση του Παναθηναϊκού πριν αποφασίσει να αποσυρθεί",
-      "summary": "Ο Ιταλός στόπερ αποκάλυψε πως το «τριφύλλι» τον προσέγγισε για τον Ιανουάριο, με τον ίδιο να εξετάζει την προοπτική για δέκα ημέρες",
-      "url": "https://monobala.gr/atserbi-apokalypse-protasi-tou-panathinaikou-prin-apofasisei-na-aposyrthei/",
-      "imageUrl": "https://monobala.gr/wp-content/uploads/2026/12/acerbi.jpg",
-      "publishedAt": "2026-12-24T08:49:47.000Z"
-    },
-    {
-      "id": "b96a1b2a327c48f7",
-      "sourceId": "monobala",
-      "title": "Superbet Κύπελλο: Το μεγάλο φαβορί, η ΑΕΚ που απειλεί και η αμφίρροπη μάχη Παναθηναϊκού-ΠΑΟΚ",
-      "summary": "Τι δείχνουν οι πιθανότητες του Football Meets Data για τις οκτώ ομάδες που συνεχίζουν στη διοργάνωση",
-      "url": "https://monobala.gr/superbet-kypello-to-megalo-favori-i-aek-pou-apeilei-kai-i-amfirropi-machi-panathinaikou-paok/",
-      "imageUrl": "https://monobala.gr/wp-content/uploads/2026/10/superbet-%CE%BA%CF%85%CF%80%CE%B5%CE%BB%CE%BB%CE%BF-%CE%95%CE%9B%CE%9B%CE%91%CE%94%CE%91%CE%A3.jpg",
-      "publishedAt": "2026-12-24T08:41:55.000Z"
-    },
-    {
-      "id": "35d92df783c5457b",
-      "sourceId": "monobala",
-      "title": "Η αποκάλυψη του Φρουκ για Παναθηναϊκό και την πρόταση που δεν κατατέθηκε",
-      "summary": "Ο Φρουκ ξεκαθάρισε τι συνέβη με τους «πράσινους», επιβεβαιώνοντας ότι υπήρξε επαφή ενδιαφέροντος",
-      "url": "https://monobala.gr/i-apokalypsi-tou-frouk-gia-ton-panathinaiko-kai-tin-protasi-pou-den-katatethike/",
-      "imageUrl": "https://monobala.gr/wp-content/uploads/2026/01/frouk.jpg",
-      "publishedAt": "2026-12-24T07:55:34.000Z"
     }
   ]
 }
