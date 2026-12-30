@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T22:42:04.472Z",
+  "generatedAt": "2026-12-30T03:00:18.116Z",
   "generator": "scripts/build-news.mjs",
   "notice": "Generated file. Do not edit by hand; run the build:news npm script to refresh.",
   "sources": [
@@ -14,14 +14,14 @@
       "id": "sdna",
       "name": "SDNA",
       "url": "https://www.sdna.gr",
-      "items": 4,
+      "items": 1,
       "ok": true
     },
     {
       "id": "athletiko",
       "name": "Athletiko",
       "url": "https://www.athletiko.gr",
-      "items": 13,
+      "items": 14,
       "ok": true
     },
     {
@@ -41,6 +41,24 @@
   ],
   "items": [
     {
+      "id": "1c847214e4f5552e",
+      "sourceId": "sdna",
+      "title": "Γκραντ: «Πρέπει να βάζουμε περισσότερους πόντους, έχουμε τόσους σκόρερ και τόσο ταλέντο»",
+      "summary": "Ο Τζέριαν Γκραντ μετά την ήττα του Παναθηναϊκού από την Φενέρ, τόνισε ότι θα πρέπει να φανεί περισσότερο το επιθετικό ταλέντο που διαθέτει το...",
+      "url": "https://www.sdna.gr/mpasket/1501211_gkrant-prepei-na-bazoyme-perissoteroys-pontoys-ehoyme-tosoys-skorer-kai-toso",
+      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/7222877_002326%5B1%5D.jpg?itok=UDrOidlz",
+      "publishedAt": "2026-12-30T00:28:00.000Z"
+    },
+    {
+      "id": "ff8cd83851612dd6",
+      "sourceId": "athletiko",
+      "title": "Όταν λείπει το καθαρό μυαλό...",
+      "summary": "Απέναντι στη Φενέρμπαχτσε ο Παναθηναϊκός είχε δεδομένα πολύ δύσκολο έργο μπροστά του. Η τουρκική ομάδα είναι η μόνη που έχει προστατέψει την έδρα της ...",
+      "url": "https://www.athletiko.gr/otan-leipei-to-katharo-myalo-125452",
+      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/7222927.JPG",
+      "publishedAt": "2026-12-29T23:01:00.000Z"
+    },
+    {
       "id": "f75759f34fbd5fdd",
       "sourceId": "gazzetta",
       "title": "Μοιάζει χαμένος στη μετάφραση...",
@@ -48,33 +66,6 @@
       "url": "https://www.gazzetta.gr/basketball/euroleague/2598988/moiazei-hamenos-sti-metafrasi",
       "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/5522614.jpg?itok=97T1ci2g",
       "publishedAt": "2026-12-29T22:37:30.000Z"
-    },
-    {
-      "id": "f5bde48de156c3ff",
-      "sourceId": "sdna",
-      "title": "Το πανόραμα της Euroleague μετά την ήττα του Παναθηναϊκού από την Φενέρ",
-      "summary": "Ολοκληρώθηκε η πρώτη στροφή στην 20η αγωνιστική της Euroleague, με τον Παναθηναϊκό να γνωρίζει την ήττα στην έδρα της Φενέρμπαχτσε.",
-      "url": "https://www.sdna.gr/mpasket/1501189_panorama-tis-euroleague-meta-tin-itta-toy-panathinaikoy-apo-tin-fener",
-      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/euroleagueball.png?itok=x7yeVZrD",
-      "publishedAt": "2026-12-29T22:13:00.000Z"
-    },
-    {
-      "id": "38995846785dbb7c",
-      "sourceId": "sdna",
-      "title": "Καμπερίδης: «Πρέπει να πετυχαίνουμε άνετα 90 πόντους με τόσο ταλέντο»",
-      "summary": "Μετά την ήττα του Παναθηναϊκού AKTOR από την Φενερμπαχτσέ, ο Σάββας Καμπερίδης μίλησε για όσα πρέπει να κρατήσουν αλλά και να βελτιώσουν οι...",
-      "url": "https://www.sdna.gr/mpasket/1501186_kamperidis-prepei-na-petyhainoyme-aneta-90-pontoys-me-toso-talento",
-      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/imagesaa12.jpg?itok=du2KUb-z",
-      "publishedAt": "2026-12-29T21:46:47.000Z"
-    },
-    {
-      "id": "63c1a91fd690a5e4",
-      "sourceId": "sdna",
-      "title": "Γιασικεβίτσιους: «Δεν ξέρω γιατί περιορίσαμε τον Παναθηναϊκό στους 7 πόντους» - Το δώρο που του έδωσε ο Ομπράντοβιτς",
-      "summary": "Ο Σάρας Γιασικεβίτσιους μετά τη νίκη της Φενερμπαχτσέ απέναντι στον Παναθηναϊκό AKTOR στάθηκε στους 7 πόντους του «τριφυλλιού» στην δεύτερη περίοδο...",
-      "url": "https://www.sdna.gr/mpasket/1501181_giasikebitsioys-den-xero-giati-periorisame-ton-panathinaiko-stoys-7-pontoys-doro",
-      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/5337907ss1.jpg?itok=-uxOouKA",
-      "publishedAt": "2026-12-29T21:21:00.000Z"
     },
     {
       "id": "9c03ffaddf40ec90",
@@ -93,15 +84,6 @@
       "url": "https://www.athletiko.gr/i-apokalypsi-toy-giasikevitsioys-gia-ton-omprantovits-moy-pire-mia-kitrini-gravata-akrivi-afoy-einai-ploysios-125440",
       "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/43/4463173.jpg?crop=2048,1152,0,56",
       "publishedAt": "2026-12-29T21:02:00.000Z"
-    },
-    {
-      "id": "8f5be7d8c235f4df",
-      "sourceId": "sdna",
-      "title": "Με τη Φενέρ φάνηκε ξεκάθαρα: Το νο1 πρόβλημα του Παναθηναϊκού αυτή την περίοδο",
-      "summary": "Η αναμέτρηση στην Κωνσταντινούπολη ανέδειξε μια παράμετρο που χρήζει ιδιαίτερης προσοχής...",
-      "url": "https://www.sdna.gr/mpasket/1501175_me-ti-fener-fanike-xekathara-no1-problima-toy-panathinaikoy-ayti-tin-periodo",
-      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/fener-pao.png?itok=ATGo1MQO",
-      "publishedAt": "2026-12-29T21:01:39.000Z"
     },
     {
       "id": "a1535c03c73cae33",
