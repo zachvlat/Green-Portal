@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "generatedAt": "2026-12-31T14:32:58.733Z",
+  "generatedAt": "2026-12-31T21:03:49.595Z",
   "generator": "scripts/build-games.mjs",
   "notice": "Generated file — do not edit by hand. Run `node scripts/build-games.mjs` to refresh.",
   "sources": [
