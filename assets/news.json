@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T23:35:27.821Z",
+  "generatedAt": "2026-12-31T03:53:25.818Z",
   "generator": "scripts/build-news.mjs",
   "notice": "Generated file. Do not edit by hand; run the build:news npm script to refresh.",
   "sources": [
@@ -41,6 +41,24 @@
   ],
   "items": [
     {
+      "id": "ca1dacca2664ccce",
+      "sourceId": "sdna",
+      "title": "Και δεύτερος «Εμπεμπά» στα εξτρέμ - Το ακατέργαστο διαμάντι από τη Ρωσία που έκλεισε ο Παναθηναϊκός",
+      "summary": "Ο Βασίλης Παπαθεοδώρου έχει «φρέσκο» βίντεο: Ο Παναθηναϊκός προχωράει για deal με τον Εμπεμπά αλλά ψάχνει και κάτι άλλο εκεί. Και ταυτόχρονα...",
+      "url": "https://www.sdna.gr/podosfairo/1501501_kai-deyteros-empempa-sta-extrem-akatergasto-diamanti-apo-ti-rosia-poy-ekleise-o",
+      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/pap%21.jpg?itok=MqWzy5BO",
+      "publishedAt": "2026-12-31T00:37:38.000Z"
+    },
+    {
+      "id": "c685ff09b284c6d8",
+      "sourceId": "sdna",
+      "title": "Tορόντο Ράπτορς - Ουάσιγκτον Ουίζαρντς",
+      "summary": "Ο Βασίλης Παπαθεοδώρου έχει «φρέσκο» βίντεο: Ο Παναθηναϊκός προχωράει για deal με τον Εμπεμπά αλλά ψάχνει και κάτι άλλο εκεί. Και ταυτόχρονα...",
+      "url": "https://www.sdna.gr/mpasket/1500263_toronto-raptors-oyasigkton-oyizarnts",
+      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/raptors.jpg?itok=WNuKXB67",
+      "publishedAt": "2026-12-31T00:25:00.000Z"
+    },
+    {
       "id": "c211968bf383c408",
       "sourceId": "athletiko",
       "title": "Ο Ερυθρός Αστέρας πέρασε από την έδρα της Παρί κι «έπιασε» τον Παναθηναϊκό",
@@ -50,15 +68,6 @@
       "publishedAt": "2026-12-30T21:54:00.000Z"
     },
     {
-      "id": "eade9f6d2c62fa7e",
-      "sourceId": "sdna",
-      "title": "Βαθμολογία: Ξέφυγε με +3 ο Παναθηναϊκός, νίκη χρυσάφι ο Μίλωνας",
-      "summary": "Ολοκληρώθηκε η 9η αγωνιστική της Novibet Volley League, με τον Παναθηναϊκό να συνεχίζει την αήττητη πορεία του. Οι «πράσινοι» επικράτησαν με 3-1...",
-      "url": "https://www.sdna.gr/bolei/1501439_bathmologia-xefyge-me-3-o-panathinaikos-niki-hrysafi-o-milonas",
-      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/5523175.jpg?itok=Ko7IJ3vU",
-      "publishedAt": "2026-12-30T21:36:08.000Z"
-    },
-    {
       "id": "bcbe4431c468cf8f",
       "sourceId": "monobala",
       "title": "Παναθηναϊκός: Φουλάρει για το εξτρέμ – Τι γίνεται με χαφ και στόπερ",
@@ -66,15 +75,6 @@
       "url": "https://monobala.gr/panathinaikos-foularei-gia-to-extrem-ti-ginetai-me-chaf-kai-stoper/",
       "imageUrl": "https://monobala.gr/wp-content/uploads/2026/12/%CE%9D%CE%AF%CF%83%CF%84%CF%81%CE%BF%CF%85%CF%80-4.jpg",
       "publishedAt": "2026-12-30T21:20:04.000Z"
-    },
-    {
-      "id": "8a83dcbb678f37cb",
-      "sourceId": "sdna",
-      "title": "DPG: «Μία στιγμή το 2026 μου χάρισε γαλήνη και ικανοποίηση»",
-      "summary": "Ο Δημήτρης Γιαννακόπουλος έκανε τον απολογισμό του για το 2026 και ξεχώρισε την επιστροφή του Ζέλικο Ομπράντοβιτς στον Παναθηναϊκό.",
-      "url": "https://www.sdna.gr/mpasket/1501448_dpg-mia-stigmi-2026-moy-harise-galini-kai-ikanopoiisi",
-      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/5231854.jpg?itok=hTdnJZOQ",
-      "publishedAt": "2026-12-30T21:01:00.000Z"
     },
     {
       "id": "83249c7bb3c74419",
