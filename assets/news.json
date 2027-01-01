@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T01:22:53.537Z",
+  "generatedAt": "2027-01-01T08:54:24.862Z",
   "generator": "scripts/build-news.mjs",
   "notice": "Generated file. Do not edit by hand; run the build:news npm script to refresh.",
   "sources": [
@@ -14,21 +14,21 @@
       "id": "sdna",
       "name": "SDNA",
       "url": "https://www.sdna.gr",
-      "items": 3,
+      "items": 1,
       "ok": true
     },
     {
       "id": "athletiko",
       "name": "Athletiko",
       "url": "https://www.athletiko.gr",
-      "items": 6,
+      "items": 8,
       "ok": true
     },
     {
       "id": "monobala",
       "name": "Monobala",
       "url": "https://monobala.gr",
-      "items": 40,
+      "items": 42,
       "ok": true
     },
     {
@@ -41,31 +41,49 @@
   ],
   "items": [
     {
-      "id": "0aba68c3f71599ba",
-      "sourceId": "sdna",
-      "title": "Αλλαγή χρόνου με μπάνιο στα χιόνια για τον Ναν! (pic)",
-      "summary": "Ο Αμερικανός γκαρντ του Παναθηναϊκού λίγο πριν την αλλαγή του χρόνου, έδειξε ότι δεν καταλαβαίνει τίποτα, βουτώντας στην πισίνα σε χιονισμένο τοπίο.",
-      "url": "https://www.sdna.gr/mpasket/1501755_allagi-hronoy-me-mpanio-sta-hionia-gia-ton-nan-pic",
-      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2027-01/Nunn.png?itok=w7aeLRlW",
-      "publishedAt": "2027-01-01T00:59:00.000Z"
+      "id": "940c690ba9454806",
+      "sourceId": "athletiko",
+      "title": "Παναθηναϊκός: «Το μέλλον που ονειρευόμασταν πλησιάζει!» (video)",
+      "summary": "Η πρώτη εικόνα του Παναθηναϊκού για το 2027 είχε άρωμα Βοτανικού και… μέλλοντος. Η ΠΑΕ υποδέχθηκε τη νέα χρονιά με ένα ξεχωριστό βίντεο από το ...",
+      "url": "https://www.athletiko.gr/panathinaikos-to-mellon-poy-oneireyomastan-plisiazei-video-125748",
+      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/50/4c3cde46-4d1c-48ac-b593-13c429f3cb82.jpeg?crop=593,334,0,62",
+      "publishedAt": "2027-01-01T08:43:00.000Z"
     },
     {
-      "id": "711459e94ffc026d",
+      "id": "c733ceea798507a4",
       "sourceId": "sdna",
-      "title": "Οκλαχόμα Σίτι Θάντερ - Μαϊάμι Χιτ",
-      "summary": "Ο Αμερικανός γκαρντ του Παναθηναϊκού λίγο πριν την αλλαγή του χρόνου, έδειξε ότι δεν καταλαβαίνει τίποτα, βουτώντας στην πισίνα σε χιονισμένο τοπίο.",
-      "url": "https://www.sdna.gr/mpasket/1500434_oklahoma-siti-thanter-maiami-hit",
-      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/mia_vs_okc_game_recap_123126_thumbnail-full%5B1%5D.png?itok=bd7FzPgM",
-      "publishedAt": "2027-01-01T00:55:00.000Z"
+      "title": "Παναθηναϊκός για το 2027 με… Βοτανικό: «Το μέλλον που ονειρευόμασταν πλησιάζει» (vid)",
+      "summary": "Ο Παναθηναϊκός υποδέχεται το 2027 με πλάνα από το νέο του υπό κατασκευή σπίτι στον Βοτανικό.",
+      "url": "https://www.sdna.gr/podosfairo/1501786_panathinaikos-gia-2027-me-botaniko-mellon-poy-oneireyomastan-plisiazei-vid",
+      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2027-01/votanikos4203.jpg?itok=lMREwBzy",
+      "publishedAt": "2027-01-01T07:55:02.000Z"
     },
     {
-      "id": "c59ac0b2c08ded9c",
-      "sourceId": "sdna",
-      "title": "Νιου Ορλίνς Πέλικανς - Λος Άντζελες Λέικερς",
-      "summary": "Ο Αμερικανός γκαρντ του Παναθηναϊκού λίγο πριν την αλλαγή του χρόνου, έδειξε ότι δεν καταλαβαίνει τίποτα, βουτώντας στην πισίνα σε χιονισμένο τοπίο.",
-      "url": "https://www.sdna.gr/mpasket/1500433_nioy-orlins-pelikans-los-antzeles-leikers",
-      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/lal_vs_nop_game_recap_123126_thumbnail-full%5B1%5D.png?itok=4rmKjffH",
-      "publishedAt": "2027-01-01T00:55:00.000Z"
+      "id": "134c4ea35f9557c7",
+      "sourceId": "athletiko",
+      "title": "Νίκες και βαθμοί ανά αγώνα: Πού κατατάσσεται ο Παναθηναϊκός ανάμεσα στους πρωτοπόρους της Ευρώπης;",
+      "summary": "Το μέγεθος της βαθμολογικής συγκομιδής του Παναθηναϊκού στο πρώτο μισό της Stoiximan Super League αποκτά ακόμη μεγαλύτερο ενδιαφέρον όταν η σύγκριση ...",
+      "url": "https://www.athletiko.gr/nikes-kai-vathmoi-ana-agona-poy-katatassetai-o-panathinaikos-anamesa-stoys-protoporoys-tis-eyropis-124996",
+      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/7216061.JPG?crop=2048,1152,0,194",
+      "publishedAt": "2027-01-01T07:41:00.000Z"
+    },
+    {
+      "id": "0b60598da91c7039",
+      "sourceId": "monobala",
+      "title": "Παναθηναϊκός: Ευχές για το 2027 με εντυπωσιακά πλάνα από τον Βοτανικό (video)",
+      "summary": "«Το μέλλον που ονειρευόμασταν πλησιάζει», ανέφερε χαρακτηριστικά η «πράσινη» ΠΑΕ",
+      "url": "https://monobala.gr/panathinaikos-efches-gia-to-2027-me-entyposiaka-plana-apo-ton-votaniko-video/",
+      "imageUrl": "https://monobala.gr/wp-content/uploads/2027/01/VOTANIKOS.jpg",
+      "publishedAt": "2027-01-01T07:30:41.000Z"
+    },
+    {
+      "id": "30adbda8785d99ce",
+      "sourceId": "monobala",
+      "title": "Έχει ίδιο όνομα με σπουδαίο πρώην ξένο του Παναθηναϊκού – Ανακοινώθηκε από δύο ομάδες την ίδια στιγμή!",
+      "summary": "Ένα πραγματικά ασυνήθιστο περιστατικό σημειώθηκε στην Ισπανία",
+      "url": "https://monobala.gr/echei-idio-onoma-me-spoudaio-proin-xeno-tou-panathinaikou-anakoinothike-apo-dyo-omades-tin-idia-stigmi/",
+      "imageUrl": "https://monobala.gr/wp-content/uploads/2027/01/Eki-Gonzales.jpg",
+      "publishedAt": "2027-01-01T07:15:40.000Z"
     },
     {
       "id": "601f16d87fd6de53",
