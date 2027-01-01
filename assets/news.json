@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T17:20:42.361Z",
+  "generatedAt": "2027-01-01T22:52:47.757Z",
   "generator": "scripts/build-news.mjs",
   "notice": "Generated file. Do not edit by hand; run the build:news npm script to refresh.",
   "sources": [
@@ -7,21 +7,21 @@
       "id": "gazzetta",
       "name": "Gazzetta",
       "url": "https://www.gazzetta.gr",
-      "items": 38,
+      "items": 39,
       "ok": true
     },
     {
       "id": "sdna",
       "name": "SDNA",
       "url": "https://www.sdna.gr",
-      "items": 1,
+      "items": 5,
       "ok": true
     },
     {
       "id": "athletiko",
       "name": "Athletiko",
       "url": "https://www.athletiko.gr",
-      "items": 5,
+      "items": 7,
       "ok": true
     },
     {
@@ -40,6 +40,168 @@
     }
   ],
   "items": [
+    {
+      "id": "a6880b25ec334825",
+      "sourceId": "athletiko",
+      "title": "«Το Σάββατο στην Ελλάδα ο Εμπεμπά - Τι απομένει για τη μεταγραφή του στον Παναθηναϊκό»",
+      "summary": "Σε ιδιαίτερα κρίσιμο σημείο βρίσκεται η υπόθεση της απόκτησης του Φρέντι Εμπεμπά από τον Παναθηναϊκό, με το βάρος πλέον να έχει μετατοπιστεί από τις ...",
+      "url": "https://www.athletiko.gr/to-savvato-stin-ellada-o-empempa-ti-apomenei-gia-ti-metagrafi-toy-ston-panathinaiko-125819",
+      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/50/imago1080837370h.jpg?crop=2048,1152,2,0",
+      "publishedAt": "2027-01-01T22:24:00.000Z"
+    },
+    {
+      "id": "c93932a8d4b7cbd3",
+      "sourceId": "sdna",
+      "title": "«Βράζουν» οι οπαδοί της Σαρλερουά για Εμπεμπά: «Γελοία τιμή τα 6 εκατομμύρια, γιατί να πάει στην Ελλάδα;» (pics)",
+      "summary": "Η διαφαινόμενη μεταγραφή του Φρέντι Εμπεμπά στον Παναθηναϊκό δεν αρέσει καθόλου στους φίλους της Σαρλερουά, αφού ο 24χρονος Κονγκολέζος πραγματοποιεί...",
+      "url": "https://www.sdna.gr/podosfairo/1501976_brazoyn-oi-opadoi-tis-sarleroya-gia-empempa-geloia-timi-ta-6-ekatommyria-giati",
+      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2027-01/mbemba.jpg?itok=g7Gd3CNW",
+      "publishedAt": "2027-01-01T22:10:00.000Z"
+    },
+    {
+      "id": "96dc47d011386c8d",
+      "sourceId": "gazzetta",
+      "title": "Φρέντι Μπεμπά: «Στην Ελλάδα για να δει τις εγκαταστάσεις του Παναθηναϊκού»",
+      "summary": "Βέλγος ρεπόρτερ υποστηρίζει ότι ο Φρέντι Μπεμπά ήρθε στην Ελλάδα για να δει τις εγκαταστάσεις του Παναθηναϊκού.",
+      "url": "https://www.gazzetta.gr/football/superleague/2599564/frenti-mpempa-stin-ellada-gia-na-dei-tis-egkatastaseis-toy",
+      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2027-01/mpempa_2_0.jpg?itok=7Z7cxBOy",
+      "publishedAt": "2027-01-01T22:03:35.000Z"
+    },
+    {
+      "id": "79b83750bab225b4",
+      "sourceId": "sdna",
+      "title": "«Πάει Ελλάδα ο Εμπεμπά, συμφώνησαν οι ομάδες, ο παίκτης θα πάρει την τελική απόφαση»",
+      "summary": "Ο 24χρονος πολιορκείται από ομάδες της Bundesliga και θέλει να δει από κοντά τα πάντα πριν πάρει την τελική του απόφαση, καθὼς Παναθηναϊκός και...",
+      "url": "https://www.sdna.gr/podosfairo/1501975_paei-ellada-o-empempa-symfonisan-oi-omades-o-paiktis-tha-parei-tin-teliki",
+      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2027-01/freddymbemba-1200x675%5B1%5D.jpg?itok=qCwkYbWy",
+      "publishedAt": "2027-01-01T21:59:00.000Z"
+    },
+    {
+      "id": "51907d3a0f2adeee",
+      "sourceId": "sdna",
+      "title": "Ουάσινγκτον Ουίζαρντς - Σαν Αντόνιο Σπερς",
+      "summary": "Ο 24χρονος πολιορκείται από ομάδες της Bundesliga και θέλει να δει από κοντά τα πάντα πριν πάρει την τελική του απόφαση, καθὼς Παναθηναϊκός και...",
+      "url": "https://www.sdna.gr/mpasket/1500439_oyasingkton-oyizarnts-san-antonio-spers",
+      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2027-01/sas_vs_was_game_recap_010127_thumbnail%5B1%5D.png?itok=OMnkyF3D",
+      "publishedAt": "2027-01-01T21:55:00.000Z"
+    },
+    {
+      "id": "745a73addb643ce8",
+      "sourceId": "gazzetta",
+      "title": "Παναθηναϊκός: Το ιστορικό 2027, ο κρίσιμος Ιανουάριος και η πιο καθοριστική μεταγραφή",
+      "summary": "O Γιάννης Σερέτης γράφει για το νέο γήπεδο του Παναθηναϊκού σε χρονιά γραμμένη ανεξίτηλα στην ιστορία του συλλόγου, αναλύει τα δεδομένα για τις μεταγραφές και εστιάζει στην πιο σημαντική για τους Πράσινους.",
+      "url": "https://www.gazzetta.gr/football/superleague/2599559/panathinaikos-istoriko-2027-o-krisimos-ianoyarios-kai-i-pio",
+      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/pao_panigiriko.jpg?itok=j6CoQ2p1",
+      "publishedAt": "2027-01-01T21:30:00.000Z"
+    },
+    {
+      "id": "396102e40194e04c",
+      "sourceId": "monobala",
+      "title": "Παναθηναϊκός: Εκεί ξεχωρίζει και έχει από κάτω τον Ολυμπιακό",
+      "summary": "Εκεί που δεν τα κατάφεραν οι «ερυθρόλευκοι» και πρωταγωνίστησε το «τριφύλλι»",
+      "url": "https://monobala.gr/panathinaikos-ekei-xechorizei-kai-echei-apo-kato-ton-olybiako/",
+      "imageUrl": "https://monobala.gr/wp-content/uploads/2026/12/5488813.jpg",
+      "publishedAt": "2027-01-01T21:25:39.000Z"
+    },
+    {
+      "id": "e043bb2c3455a519",
+      "sourceId": "sdna",
+      "title": "Η «δίψα» φαίνεται στη διάθεση",
+      "summary": "Ο Παναθηναϊκός είναι η καλύτερη ομάδα του πρωταθλήματος, με το ποιοτικότερο και πληρέστερο ρόστερ, αλλά συγχρόνως και αυτή με τη μεγαλύτερη διάθεση...",
+      "url": "https://www.sdna.gr/podosfairo/1501946_i-dipsa-fainetai-sti-diathesi",
+      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/panatha3382_0.jpg?itok=hDmF3t4O",
+      "publishedAt": "2027-01-01T21:16:13.000Z"
+    },
+    {
+      "id": "cf5ec6c0b3d17077",
+      "sourceId": "sdna",
+      "title": "Γι' αυτό αγόρασε πανάκριβα τον Εμπεμπά ο Παναθηναϊκός: «Τι παραπάνω κάνει από εξτρέμ»",
+      "summary": "Ο 24χρονος δεξιοπόδαρος εξτρέμ, που παίζει κυρίως αριστερά (με ανάποδο πόδι, όπως ο Αντίνο) αλλά μπορεί να τα καταφέρει μια χαρά και δεξιά,...",
+      "url": "https://www.sdna.gr/podosfairo/1501968_gi-ayto-agorase-panakriba-ton-empempa-o-panathinaikos-ti-parapano-kanei-apo",
+      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2027-01/nebasse.png?itok=F98_H-u4",
+      "publishedAt": "2027-01-01T20:50:15.000Z"
+    },
+    {
+      "id": "0839cf3e08cfeb1e",
+      "sourceId": "athletiko",
+      "title": "«Η αποκάλυψη της σεζόν - Μεγάλο πλήγμα η αποχώρησή του»: Τι λένε στο Βέλγιο για Εμπεμπά και Παναθηναϊκό",
+      "summary": "Η επικείμενη μεταγραφή του Φρέντι Εμπεμπά στον Παναθηναϊκό έχει προκαλέσει πολύ μεγάλο ενδιαφέρον και στον βελγικό Τύπο, καθώς η Σαρλερουά βρίσκεται ...",
+      "url": "https://www.athletiko.gr/i-apokalypsi-tis-sezon-megalo-pligma-i-apochorisi-toy-ti-lene-sto-velgio-gia-empempa-kai-panathinaiko-125815",
+      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/imago1087357279h.jpg?crop=2046,1151,0,87",
+      "publishedAt": "2027-01-01T20:50:00.000Z"
+    },
+    {
+      "id": "01014e8bf44dc2d1",
+      "sourceId": "athletiko",
+      "title": "Ο Παναθηναϊκός ανάμεσα στις 30 ομάδες με τη καλύτερη βαθμολογική συγκομιδή στην Ευρώπη μέσα στο 2026",
+      "summary": "Η συγκομιδή του Παναθηναϊκού κατά τη διάρκεια του ημερολογιακού έτους που ολοκληρώθηκε αποκτά ακόμη μεγαλύτερο ενδιαφέρον όταν αναχθεί σε ευρωπαϊκό ...",
+      "url": "https://www.athletiko.gr/o-panathinaikos-anamesa-stis-30-omades-me-ti-kalyteri-vathmologiki-sygkomidi-stin-eyropi-mesa-sto-2026-125813",
+      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/45/7147534.jpg?crop=2048,1152,0,0",
+      "publishedAt": "2027-01-01T20:03:00.000Z"
+    },
+    {
+      "id": "c41804a87ed7d3ce",
+      "sourceId": "gazzetta",
+      "title": "Φρέντι Μπεμπά: «Ο Παναθηναϊκός τον έκλεισε με 6 εκατ. ευρώ»",
+      "summary": "Οι Βέλγοι υποστηρίζουν ότι ο Παναθηναϊκός ήρθε σε συμφωνία με τη Σαρλερουά για την απόκτηση του Μπεμπά έναντι 6 εκατ. ευρώ.",
+      "url": "https://www.gazzetta.gr/football/superleague/2599548/frenti-mpempa-o-panathinaikos-ton-ekleise-me-6-ekat-eyro",
+      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2027-01/mpempa.jpg?itok=URjv80Mg",
+      "publishedAt": "2027-01-01T19:42:41.000Z"
+    },
+    {
+      "id": "0e8c563d3fa4bdfb",
+      "sourceId": "monobala",
+      "title": "«Οριστική συμφωνία Παναθηναϊκού με Σαρλερουά για Μπεμπά»",
+      "summary": "Μια ανάσα από τη μετακίνησή του στην Αθήνα φέρεται να βρίσκεται ο Φρέντι Μπεμπά",
+      "url": "https://monobala.gr/oristiki-symfonia-panathinaikou-me-sarleroua-gia-beba/",
+      "imageUrl": "https://monobala.gr/wp-content/uploads/2026/12/mbemba-1.jpg",
+      "publishedAt": "2027-01-01T19:24:01.000Z"
+    },
+    {
+      "id": "b1b4eb86bc95a3ea",
+      "sourceId": "gazzetta",
+      "title": "Παναθηναϊκός: Πήρε τους περισσότερους βαθμούς το 2026 στην Ελλάδα",
+      "summary": "Η αναφορά του FMD για τις ομάδες που είχαν τους περισσότερους βαθμούς εντός του 2026 στις χώρες τους.",
+      "url": "https://www.gazzetta.gr/football/superleague/2599546/panathinaikos-pire-toys-perissoteroys-bathmoys-2026-stin-ellada",
+      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2027-01/pao_1.jpg?itok=mKPt8t86",
+      "publishedAt": "2027-01-01T19:14:23.000Z"
+    },
+    {
+      "id": "079cbfe26c7fdbf2",
+      "sourceId": "athletiko",
+      "title": "Για οριστική συμφωνία του Παναθηναϊκού με την Σαρλερουά για τον Εμπεμπά κάνουν λόγο στο Βέλγιο",
+      "summary": "Για οριστικό «happy end» στην υπόθεση του Φρέντι Εμπεμπά για τον Παναθηναϊκό κάνουν λόγο οι Βέλγοι, καθώς το «sudinfo.be», το οποίο είχε ...",
+      "url": "https://www.athletiko.gr/gia-oristiki-symfonia-toy-panathinaikoy-me-tin-sarleroya-gia-ton-empempa-kanoyn-logo-sto-velgio-125808",
+      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/50/imago1087516874h.jpg?crop=2048,1152,0,0",
+      "publishedAt": "2027-01-01T19:12:00.000Z"
+    },
+    {
+      "id": "35097a3d2d223748",
+      "sourceId": "gazzetta",
+      "title": "EuroLeague: Πόσο άλλαξε η βαθμολογία σε σχέση με πέρυσι, πού βρίσκονταν Ολυμπιακός και Παναθηναϊκός",
+      "summary": "Η EuroLeague έκανε γνωστή τη βαθμολογία σε σχέση με πέρυσι. Πού βρίσκονται Ολυμπιακός και Παναθηναϊκός σήμερα.",
+      "url": "https://www.gazzetta.gr/basketball/euroleague/2599541/euroleague-poso-allaxe-i-bathmologia-se-shesi-me-perysi-poy-einai",
+      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/fournier_nunn_eurokinissi.jpg?itok=3dtHBizg",
+      "publishedAt": "2027-01-01T18:26:22.000Z"
+    },
+    {
+      "id": "808f64414a37e6a0",
+      "sourceId": "gazzetta",
+      "title": "Παναθηναϊκός: Γιγαντώνεται εντός κι εκτός γηπέδου",
+      "summary": "Ο Παναθηναϊκός διανύει τη χρονιά της μεγάλης του αναβάθμισης, που ξεκίνησε από το στελεχιακό και το αγωνιστικό δυναμικό και θα κορυφωθεί με την είσοδό του στο νέο γήπεδο και όσα αυτό θα φέρει.",
+      "url": "https://www.gazzetta.gr/football/superleague/2599081/panathinaikos-gigantonetai-entos-ki-ektos-gipedoy",
+      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/no3gip_alafou_kots_nestr.jpg?itok=p5EoEycO",
+      "publishedAt": "2027-01-01T17:45:00.000Z"
+    },
+    {
+      "id": "bc515af55a722f48",
+      "sourceId": "monobala",
+      "title": "Παναθηναϊκός: Ο Μπεμπά έρχεται με φόρα – Οι αριθμοί που προκαλούν ενθουσιασμό",
+      "summary": "Ο 24χρονος εξτρέμ πραγματοποιεί την πιο παραγωγική χρονιά του, έχοντας ήδη συμμετοχή σε 11 γκολ σε όλες τις διοργανώσεις με τη βελγική ομάδα",
+      "url": "https://monobala.gr/panathinaikos-o-beba-erchetai-me-fora-oi-arithmoi-pou-prokaloun-enthousiasmo/",
+      "imageUrl": "https://monobala.gr/wp-content/uploads/2027/01/%CE%9C%CF%80%CE%B5%CE%BC%CF%80%CE%AC.jpg",
+      "publishedAt": "2027-01-01T17:03:20.000Z"
+    },
     {
       "id": "82031b61e9720c54",
       "sourceId": "athletiko",
@@ -66,15 +228,6 @@
       "url": "https://www.athletiko.gr/posa-gkol-echei-vrei-o-panathinaikos-me-tis-paremvaseis-toy-nistroyp-apo-ton-pagko-124989",
       "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/5467409.jpg?crop=1248,702,0,34",
       "publishedAt": "2027-01-01T15:42:00.000Z"
-    },
-    {
-      "id": "bf23b8153aca041a",
-      "sourceId": "sdna",
-      "title": "Εμπλέκουν ξανά τον Παναθηναϊκό με τον Μπιέρκεμπο (pic)",
-      "summary": "Το όνομα του Ισάκ Μπιέρκεμπο επανήλθε στο προσκήνιο για τον Παναθηναϊκό, παρά την πρόσφατη διάψευση του «Τριφυλλιού».",
-      "url": "https://www.sdna.gr/podosfairo/1501907_emplekoyn-xana-ton-panathinaiko-me-ton-mpierkempo-pic",
-      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2027-01/bjerkebo1.jpg?itok=r-C-33eu",
-      "publishedAt": "2027-01-01T15:36:00.000Z"
     },
     {
       "id": "3b662653d5cb9510",
@@ -104,15 +257,6 @@
       "publishedAt": "2027-01-01T12:23:07.000Z"
     },
     {
-      "id": "7ed58e5c2eef48fb",
-      "sourceId": "athletiko",
-      "title": "Φρέντι Εμπεμπά Analysis: Τι θα φέρει στον Παναθηναϊκό και γιατί τον επέλεξαν Κοτσόλης και Νίστρουπ",
-      "summary": "Στη τρίτη μεταγραφική περίοδο που «εμπλέκεται» ο Στέφανος Κοτσόλης στον Παναθηναϊκό, έχει καταστεί πλέον σαφές ότι η ανάλυση δεδομένων (τα γνωστά...",
-      "url": "https://www.athletiko.gr/frenti-empempa-analysis-ti-tha-ferei-ston-panathinaiko-kai-giati-ton-epelexan-kotsolis-kai-nistroyp-125673",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/50/imago1087135475h.jpg?crop=2048,1152,0,71",
-      "publishedAt": "2027-01-01T11:00:00.000Z"
-    },
-    {
       "id": "6a291a8b4e4e63ee",
       "sourceId": "monobala",
       "title": "Ο Βοτανικός του… μέλλοντος: Φοβερές εικόνες από οπαδό για το νέο γήπεδο του Παναθηναϊκού",
@@ -120,15 +264,6 @@
       "url": "https://monobala.gr/o-votanikos-tou-mellontos-foveres-eikones-apo-opado-gia-to-neo-gipedo-tou-panathinaikou/",
       "imageUrl": "https://monobala.gr/wp-content/uploads/2024/05/votanikos-2.jpg",
       "publishedAt": "2027-01-01T10:31:45.000Z"
-    },
-    {
-      "id": "0f9f4c09f506a26e",
-      "sourceId": "athletiko",
-      "title": "Η κίνηση... ματ του Ζέλικο Ομπράντοβιτς στη γιορτινή φωτογράφιση του Παναθηναϊκού",
-      "summary": "Ο Παναθηναϊκός, εν μέσω της εορταστικής περιόδου, κοινοποίησε στα social media του βίντεο με την επίσημη χριστουγεννιάτικη φωτογράφιση της ομάδας. Μια...",
-      "url": "https://www.athletiko.gr/i-giortini-fotografisi-toy-panathinaikoy-i-kinisi-mat-toy-zeliko-omprantovits-125754",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/50/obradovic.png?crop=1567,881,0,0",
-      "publishedAt": "2027-01-01T09:58:00.000Z"
     },
     {
       "id": "2a48ffe1547676c0",
@@ -545,24 +680,6 @@
       "publishedAt": "2026-12-29T20:01:00.000Z"
     },
     {
-      "id": "84827821fadb476b",
-      "sourceId": "gazzetta",
-      "title": "Βαθμολογία EuroLeague: Έτσι διαμορφώθηκε με τον Παναθηναϊκό για πρώτη φορά εκτός 4άδας",
-      "summary": "Δείτε πώς διαμορφώθηκε η βαθμολογία της EuroLeague μετά την ήττα του Παναθηναϊκού από τη Φενέρμπαχτσε στην Κωνσταντινούπολη.",
-      "url": "https://www.gazzetta.gr/basketball/euroleague/2598956/bathmologia-euroleague-etsi-diamorfothike-meta-tin-itta-toy",
-      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/grand_eurokinissi_1.jpg?itok=dTqnRtVI",
-      "publishedAt": "2026-12-29T20:00:00.000Z"
-    },
-    {
-      "id": "5bd60f330b87e17b",
-      "sourceId": "gazzetta",
-      "title": "Φενέρμπαχτσε - Παναθηναϊκός 76-72: Όταν «ξύπνησε» ήταν πολύ αργά",
-      "summary": "Ο Παναθηναϊκός πλήρωσε το κάκιστο 2ο δεκάλεπτο και ηττήθηκε στην Πόλη από τη Φενέρμπαχτσε με 76-72. Καλύτερος ο Σλούκας, το πάλεψε στο τέλος ο Μπάντιο.",
-      "url": "https://www.gazzetta.gr/basketball/euroleague/2598957/fenermpahtse-panathinaikos-76-00-otan-xypnise-itan-poly-arga",
-      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/sloukas_eurokinissi.jpg?itok=pAr_0vRo",
-      "publishedAt": "2026-12-29T19:59:00.000Z"
-    },
-    {
       "id": "56bd0b42248e37bb",
       "sourceId": "monobala",
       "title": "«Παναθηναϊκός και Ολυμπιακός σε “μάχη” για τον αρχηγό της Νιούελς Ολντ Μπόις»",
@@ -570,33 +687,6 @@
       "url": "https://monobala.gr/panathinaikos-kai-olybiakos-se-machi-gia-ton-archigo-tis-niouels-olnt-bois/",
       "imageUrl": "https://monobala.gr/wp-content/uploads/2026/12/%CE%A1%CE%B5%CE%B3%CE%B9%CE%AC%CF%81%CE%B4%CE%BF.jpg",
       "publishedAt": "2026-12-29T18:59:11.000Z"
-    },
-    {
-      "id": "60f62fcce0cd6605",
-      "sourceId": "gazzetta",
-      "title": "Φενέρμπαχτσε - Παναθηναϊκός: Σκόραραν μόλις 7 πόντους στο δεύτερο δεκάλεπτο οι «πράσνινοι»",
-      "summary": "Ο Παναθηναϊκός μπλόκαρε στην επίθεσή του στο δεύτερο δεκάλεπτο κόντρα στη Φενέρμπαχτσε, σκοράροντας μόλις 7 πόντους.",
-      "url": "https://www.gazzetta.gr/basketball/euroleague/2598949/fenermpahtse-panathinaikos-skoraran-molis-7-pontoys-sto-deytero",
-      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/bonga_eurokinisi.jpg?itok=wMQPQDJb",
-      "publishedAt": "2026-12-29T18:49:54.000Z"
-    },
-    {
-      "id": "8c6c20b1b17ce020",
-      "sourceId": "gazzetta",
-      "title": "Παναθηναϊκός: Ξεκίνησε συνομιλίες με τον Λούκα Ρεγκιάρντο, που θέλει και ο Ολυμπιακός, λένε οι Αργεντίνοι",
-      "summary": "Σύμφωνα με δημοσίευμα από την Αργεντινή, ο Παναθηναϊκός μιλάει με την Νιούελς Ολντ Μπόις για τον Λούκα Ρεγκιάρντο, για τον οποίο ενδιαφέρεται και ο Ολυμπιακός.",
-      "url": "https://www.gazzetta.gr/football/superleague/2598943/panathinaikos-xekinise-synomilies-me-ton-loyka-regkiarnto-poy-thelei",
-      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/regiardo_1.jpg?itok=aJYt4ejL",
-      "publishedAt": "2026-12-29T18:16:26.000Z"
-    },
-    {
-      "id": "e4dbde6fd36d6c68",
-      "sourceId": "gazzetta",
-      "title": "Φενέρμπαχτσε - Παναθηναϊκός: Τα... έσπασαν με 1/14 τρίποντα στην πρώτη περίοδο",
-      "summary": "Ο Παναθηναϊκός τελείωσε την πρώτη περίοδο με 1/7 τρίποντα, 0/7 είχε η Φενέρμπαχτσε.",
-      "url": "https://www.gazzetta.gr/basketball/euroleague/2598941/fenermpahtse-panathinaikos-ta-espasan-me-114-triponta-stin-proti",
-      "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/hernangomez_eurokinissi.jpg?itok=qSeJYYCP",
-      "publishedAt": "2026-12-29T18:13:51.000Z"
     },
     {
       "id": "346bb6a55d57ab6a",
@@ -777,33 +867,6 @@
       "url": "https://monobala.gr/panathinaikos-se-proto-plano-o-extrem-prochoroun-oi-epafes/",
       "imageUrl": "https://monobala.gr/wp-content/uploads/2026/07/7006588.jpg",
       "publishedAt": "2026-12-27T11:25:53.000Z"
-    },
-    {
-      "id": "8a63dfcf62ba1f53",
-      "sourceId": "monobala",
-      "title": "«Μάχη Παναθηναϊκού με τρεις ομάδες για Νταβιτασβίλι – Το πλεονέκτημα των ερυθρόλευκων στην υπόθεση του Γεωργιανού»",
-      "summary": "Ο Γεωργιανός εξτρέμ βρίσκεται στο επίκεντρο του μεταγραφικού ενδιαφέροντος ενόψει Ιανουαρίου, με τους «πράσινους» να έχουν ανταγωνισμό",
-      "url": "https://monobala.gr/machi-panathinaikou-me-treis-omades-gia-ntavitasvili-to-pleonektima-ton-erythrolefkon-stin-ypothesi-tou-georgianou/",
-      "imageUrl": "https://monobala.gr/wp-content/uploads/2026/12/%CE%9D%CF%84%CE%B1%CE%B2%CE%B9%CF%84%CE%B1%CF%83%CE%B2%CE%AF%CE%BB%CE%B9.jpg",
-      "publishedAt": "2026-12-27T10:13:35.000Z"
-    },
-    {
-      "id": "9cba5b56ae05befa",
-      "sourceId": "monobala",
-      "title": "Κινγκς Κάνγκουα: Ο πιο επιδραστικός παίκτης του Παναθηναϊκού μέσα από αριθμούς!",
-      "summary": "Το monobala.gr αναλύει το παιχνίδι του διεθνούς χαφ του «τριφυλλιού» και εξηγεί γιατί ο Κάνγκουα αποτελεί τον πολυτιμότερο πράσινο μέσο!",
-      "url": "https://monobala.gr/kingks-kangkoua-o-pio-epidrastikos-paiktis-tou-panathinaikou-mesa-apo-arithmous/",
-      "imageUrl": "https://monobala.gr/wp-content/uploads/2026/12/Kangwa.jpg",
-      "publishedAt": "2026-12-27T08:09:41.000Z"
-    },
-    {
-      "id": "7318071e6e302fb6",
-      "sourceId": "monobala",
-      "title": "Παναθηναϊκός: Γιατί μπορεί να το πάει μέχρι τέλους",
-      "summary": "Συνολικά τώρα, υπάρχουν τέσσερις καθοριστικοί στατιστικοί δείκτες που τον κρατάνε ψηλά και μπορούν να τον πάνε μέχρι τέλους",
-      "url": "https://monobala.gr/panathinaikos-giati-borei-na-to-paei-mechri-telous/",
-      "imageUrl": "https://monobala.gr/wp-content/uploads/2026/12/pao-7.jpg",
-      "publishedAt": "2026-12-26T21:02:18.000Z"
     }
   ]
 }
