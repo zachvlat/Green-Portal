@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T03:26:33.821Z",
+  "generatedAt": "2027-01-02T10:50:03.258Z",
   "generator": "scripts/build-news.mjs",
   "notice": "Generated file. Do not edit by hand; run the build:news npm script to refresh.",
   "sources": [
@@ -14,14 +14,14 @@
       "id": "sdna",
       "name": "SDNA",
       "url": "https://www.sdna.gr",
-      "items": 1,
+      "items": 0,
       "ok": true
     },
     {
       "id": "athletiko",
       "name": "Athletiko",
       "url": "https://www.athletiko.gr",
-      "items": 7,
+      "items": 2,
       "ok": true
     },
     {
@@ -41,22 +41,22 @@
   ],
   "items": [
     {
-      "id": "0eb4df0d9eeb011d",
-      "sourceId": "sdna",
-      "title": "Ευρωλίγκα: Απίθανη η επιστροφή αγώνων στο Ισραήλ, ο Παναθηναϊκός θα πήγαινε 21 Γενάρη στο Τελ Αβίβ!",
-      "summary": "Τα νέα γεγονότα και οι στρατιωτικές επιχειρήσεις σε Ιράν και Ισραήλ πολύ δύσκολα θα επιτρέψουν επιστροφή των αγώνων της Ευρωλίγκα όπως είχε...",
-      "url": "https://www.sdna.gr/mpasket/1502006_eyroligka-apithani-i-epistrofi-agonon-sto-israil-o-panathinaikos-tha-pigaine-21",
-      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-10/5387731.jpg?itok=gdD-fHng",
-      "publishedAt": "2027-01-02T00:54:00.000Z"
+      "id": "c2a1b08b259db26d",
+      "sourceId": "athletiko",
+      "title": "«Η Μπολόνια κινείται για τον Φρέντρουπ που είχε απασχολήσει Ολυμπιακό και Παναθηναϊκό»",
+      "summary": "Εντός των ιταλικών συνόρων φαίνεται πως βρίσκεται ο επόμενος σταθμός της καριέρας του Μόρτεν Φρέντρουπ, το όνομα του οποίου είχε απασχολήσει στο ...",
+      "url": "https://www.athletiko.gr/i-mpolonia-kineitai-gia-ton-frentroyp-poy-eiche-apascholisei-olympiako-kai-panathinaiko-125886",
+      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/50/fredrup.jpg?crop=1506,847,11,0",
+      "publishedAt": "2027-01-02T10:48:00.000Z"
     },
     {
-      "id": "a6880b25ec334825",
+      "id": "42b85a5b29c3a5a4",
       "sourceId": "athletiko",
-      "title": "«Το Σάββατο στην Ελλάδα ο Εμπεμπά - Τι απομένει για τη μεταγραφή του στον Παναθηναϊκό»",
-      "summary": "Σε ιδιαίτερα κρίσιμο σημείο βρίσκεται η υπόθεση της απόκτησης του Φρέντι Εμπεμπά από τον Παναθηναϊκό, με το βάρος πλέον να έχει μετατοπιστεί από τις ...",
-      "url": "https://www.athletiko.gr/to-savvato-stin-ellada-o-empempa-ti-apomenei-gia-ti-metagrafi-toy-ston-panathinaiko-125819",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/50/imago1080837370h.jpg?crop=2048,1152,2,0",
-      "publishedAt": "2027-01-01T22:24:00.000Z"
+      "title": "Στον «αέρα» η επιστροφή της EuroLeague στο Ισραήλ - Τα δεδομένα για τα ματς Παναθηναϊκού και Ολυμπιακού",
+      "summary": "Η έκρυθμη κατάσταση που επικρατεί εκ νέου στη Μέση Ανατολή φαίνεται να... τινάζει στον «αέρα» την απόφαση που είχαν πάρει οι μέτοχοι της EuroLeague ...",
+      "url": "https://www.athletiko.gr/ston-aera-i-epistrofi-tis-euroleague-sto-israil-ta-dedomena-gia-panathinaiko-kai-olympiako-125866",
+      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/48/6991557-50XG2.jpg?crop=2049,1152,0,0",
+      "publishedAt": "2027-01-02T07:32:00.000Z"
     },
     {
       "id": "96dc47d011386c8d",
@@ -86,24 +86,6 @@
       "publishedAt": "2027-01-01T21:25:39.000Z"
     },
     {
-      "id": "0839cf3e08cfeb1e",
-      "sourceId": "athletiko",
-      "title": "«Η αποκάλυψη της σεζόν - Μεγάλο πλήγμα η αποχώρησή του»: Τι λένε στο Βέλγιο για Εμπεμπά και Παναθηναϊκό",
-      "summary": "Η επικείμενη μεταγραφή του Φρέντι Εμπεμπά στον Παναθηναϊκό έχει προκαλέσει πολύ μεγάλο ενδιαφέρον και στον βελγικό Τύπο, καθώς η Σαρλερουά βρίσκεται ...",
-      "url": "https://www.athletiko.gr/i-apokalypsi-tis-sezon-megalo-pligma-i-apochorisi-toy-ti-lene-sto-velgio-gia-empempa-kai-panathinaiko-125815",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/imago1087357279h.jpg?crop=2046,1151,0,87",
-      "publishedAt": "2027-01-01T20:50:00.000Z"
-    },
-    {
-      "id": "01014e8bf44dc2d1",
-      "sourceId": "athletiko",
-      "title": "Ο Παναθηναϊκός ανάμεσα στις 30 ομάδες με τη καλύτερη βαθμολογική συγκομιδή στην Ευρώπη μέσα στο 2026",
-      "summary": "Η συγκομιδή του Παναθηναϊκού κατά τη διάρκεια του ημερολογιακού έτους που ολοκληρώθηκε αποκτά ακόμη μεγαλύτερο ενδιαφέρον όταν αναχθεί σε ευρωπαϊκό ...",
-      "url": "https://www.athletiko.gr/o-panathinaikos-anamesa-stis-30-omades-me-ti-kalyteri-vathmologiki-sygkomidi-stin-eyropi-mesa-sto-2026-125813",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/45/7147534.jpg?crop=2048,1152,0,0",
-      "publishedAt": "2027-01-01T20:03:00.000Z"
-    },
-    {
       "id": "c41804a87ed7d3ce",
       "sourceId": "gazzetta",
       "title": "Φρέντι Μπεμπά: «Ο Παναθηναϊκός τον έκλεισε με 6 εκατ. ευρώ»",
@@ -129,15 +111,6 @@
       "url": "https://www.gazzetta.gr/football/superleague/2599546/panathinaikos-pire-toys-perissoteroys-bathmoys-2026-stin-ellada",
       "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2027-01/pao_1.jpg?itok=mKPt8t86",
       "publishedAt": "2027-01-01T19:14:23.000Z"
-    },
-    {
-      "id": "079cbfe26c7fdbf2",
-      "sourceId": "athletiko",
-      "title": "Για οριστική συμφωνία του Παναθηναϊκού με την Σαρλερουά για τον Εμπεμπά κάνουν λόγο στο Βέλγιο",
-      "summary": "Για οριστικό «happy end» στην υπόθεση του Φρέντι Εμπεμπά για τον Παναθηναϊκό κάνουν λόγο οι Βέλγοι, καθώς το «sudinfo.be», το οποίο είχε ...",
-      "url": "https://www.athletiko.gr/gia-oristiki-symfonia-toy-panathinaikoy-me-tin-sarleroya-gia-ton-empempa-kanoyn-logo-sto-velgio-125808",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/50/imago1087516874h.jpg?crop=2048,1152,0,0",
-      "publishedAt": "2027-01-01T19:12:00.000Z"
     },
     {
       "id": "35097a3d2d223748",
@@ -167,15 +140,6 @@
       "publishedAt": "2027-01-01T17:03:20.000Z"
     },
     {
-      "id": "82031b61e9720c54",
-      "sourceId": "athletiko",
-      "title": "Πρωτοχρονιά στο γήπεδο για τον Παναθηναϊκό με το βλέμμα στο ντέρμπι με Ολυμπιακό",
-      "summary": "Χωρίς περιθώρια για χαλάρωση συνεχίζεται η προετοιμασία του Παναθηναϊκού, με το «τριφύλλι» να περνά την πρώτη ημέρα του χρόνου στο παρκέ ενόψει της ...",
-      "url": "https://www.athletiko.gr/protochronia-sto-gipedo-gia-ton-panathinaiko-me-to-vlemma-sto-ntermpi-me-olympiako-125796",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/48/45697.JPG?crop=2048,1152,0,31",
-      "publishedAt": "2027-01-01T16:22:00.000Z"
-    },
-    {
       "id": "f6308a05c623b432",
       "sourceId": "monobala",
       "title": "Παναθηναϊκός: Τον συνδέουν με Μπιερκέμπο – Στο παιχνίδι και η Σεβίλλη",
@@ -185,15 +149,6 @@
       "publishedAt": "2027-01-01T15:55:32.000Z"
     },
     {
-      "id": "4b05707b3f93ee18",
-      "sourceId": "athletiko",
-      "title": "Πόσα γκολ έχει βρει ο Παναθηναϊκός με τις παρεμβάσεις του Νίστρουπ από τον πάγκο;",
-      "summary": "Ένα από τα ενδιαφέροντα στοιχεία που προκύπτουν από την εξαιρετική πορεία του Παναθηναϊκού στο φετινό πρωτάθλημα αφορά τη διαχείριση των αγώνων από ...",
-      "url": "https://www.athletiko.gr/posa-gkol-echei-vrei-o-panathinaikos-me-tis-paremvaseis-toy-nistroyp-apo-ton-pagko-124989",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/5467409.jpg?crop=1248,702,0,34",
-      "publishedAt": "2027-01-01T15:42:00.000Z"
-    },
-    {
       "id": "3b662653d5cb9510",
       "sourceId": "gazzetta",
       "title": "Κουτλουάι για Φρανσίσκο: «Ήταν σαν φάντασμα στο παρκέ»",
@@ -201,15 +156,6 @@
       "url": "https://www.gazzetta.gr/basketball/euroleague/2599503/koytloyai-gia-fransisko-itan-san-fantasma-sto-parke",
       "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-11/francisco-eurokinissi_4.jpg?itok=cU0mZymR",
       "publishedAt": "2027-01-01T14:15:00.000Z"
-    },
-    {
-      "id": "d237578e691d4510",
-      "sourceId": "athletiko",
-      "title": "Ο Ταμπόρδα βρήκε το ρόλο του στον Παναθηναϊκό του Νίστρουπ κι έγινε το πιο... αθόρυβο «όπλο» του",
-      "summary": "Είναι σαν να βλέπει κανείς μέσα σε λίγους μήνες έναν «άλλον» παίκτη... Κι όμως, ο Βισέντε Ταμπόρδα, δεν άλλαξε (σχεδόν) τίποτα πάνω του. Η προσέγγιση ...",
-      "url": "https://www.athletiko.gr/o-tamporda-vrike-to-rolo-toy-ston-panathinaiko-toy-nistroyp-ki-eghine-to-pio-athorivo-oplo-toy-124608",
-      "imageUrl": "https://cdn.athletiko.gr/portal-img/feedimage/49/7215978.JPG?crop=2048,1152,0,0",
-      "publishedAt": "2027-01-01T13:30:00.000Z"
     },
     {
       "id": "48f1b82ffd7c4466",
