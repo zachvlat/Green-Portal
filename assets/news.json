@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T22:52:47.757Z",
+  "generatedAt": "2027-01-02T03:26:33.821Z",
   "generator": "scripts/build-news.mjs",
   "notice": "Generated file. Do not edit by hand; run the build:news npm script to refresh.",
   "sources": [
@@ -14,7 +14,7 @@
       "id": "sdna",
       "name": "SDNA",
       "url": "https://www.sdna.gr",
-      "items": 5,
+      "items": 1,
       "ok": true
     },
     {
@@ -41,6 +41,15 @@
   ],
   "items": [
     {
+      "id": "0eb4df0d9eeb011d",
+      "sourceId": "sdna",
+      "title": "Ευρωλίγκα: Απίθανη η επιστροφή αγώνων στο Ισραήλ, ο Παναθηναϊκός θα πήγαινε 21 Γενάρη στο Τελ Αβίβ!",
+      "summary": "Τα νέα γεγονότα και οι στρατιωτικές επιχειρήσεις σε Ιράν και Ισραήλ πολύ δύσκολα θα επιτρέψουν επιστροφή των αγώνων της Ευρωλίγκα όπως είχε...",
+      "url": "https://www.sdna.gr/mpasket/1502006_eyroligka-apithani-i-epistrofi-agonon-sto-israil-o-panathinaikos-tha-pigaine-21",
+      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-10/5387731.jpg?itok=gdD-fHng",
+      "publishedAt": "2027-01-02T00:54:00.000Z"
+    },
+    {
       "id": "a6880b25ec334825",
       "sourceId": "athletiko",
       "title": "«Το Σάββατο στην Ελλάδα ο Εμπεμπά - Τι απομένει για τη μεταγραφή του στον Παναθηναϊκό»",
@@ -50,15 +59,6 @@
       "publishedAt": "2027-01-01T22:24:00.000Z"
     },
     {
-      "id": "c93932a8d4b7cbd3",
-      "sourceId": "sdna",
-      "title": "«Βράζουν» οι οπαδοί της Σαρλερουά για Εμπεμπά: «Γελοία τιμή τα 6 εκατομμύρια, γιατί να πάει στην Ελλάδα;» (pics)",
-      "summary": "Η διαφαινόμενη μεταγραφή του Φρέντι Εμπεμπά στον Παναθηναϊκό δεν αρέσει καθόλου στους φίλους της Σαρλερουά, αφού ο 24χρονος Κονγκολέζος πραγματοποιεί...",
-      "url": "https://www.sdna.gr/podosfairo/1501976_brazoyn-oi-opadoi-tis-sarleroya-gia-empempa-geloia-timi-ta-6-ekatommyria-giati",
-      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2027-01/mbemba.jpg?itok=g7Gd3CNW",
-      "publishedAt": "2027-01-01T22:10:00.000Z"
-    },
-    {
       "id": "96dc47d011386c8d",
       "sourceId": "gazzetta",
       "title": "Φρέντι Μπεμπά: «Στην Ελλάδα για να δει τις εγκαταστάσεις του Παναθηναϊκού»",
@@ -66,24 +66,6 @@
       "url": "https://www.gazzetta.gr/football/superleague/2599564/frenti-mpempa-stin-ellada-gia-na-dei-tis-egkatastaseis-toy",
       "imageUrl": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2027-01/mpempa_2_0.jpg?itok=7Z7cxBOy",
       "publishedAt": "2027-01-01T22:03:35.000Z"
-    },
-    {
-      "id": "79b83750bab225b4",
-      "sourceId": "sdna",
-      "title": "«Πάει Ελλάδα ο Εμπεμπά, συμφώνησαν οι ομάδες, ο παίκτης θα πάρει την τελική απόφαση»",
-      "summary": "Ο 24χρονος πολιορκείται από ομάδες της Bundesliga και θέλει να δει από κοντά τα πάντα πριν πάρει την τελική του απόφαση, καθὼς Παναθηναϊκός και...",
-      "url": "https://www.sdna.gr/podosfairo/1501975_paei-ellada-o-empempa-symfonisan-oi-omades-o-paiktis-tha-parei-tin-teliki",
-      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2027-01/freddymbemba-1200x675%5B1%5D.jpg?itok=qCwkYbWy",
-      "publishedAt": "2027-01-01T21:59:00.000Z"
-    },
-    {
-      "id": "51907d3a0f2adeee",
-      "sourceId": "sdna",
-      "title": "Ουάσινγκτον Ουίζαρντς - Σαν Αντόνιο Σπερς",
-      "summary": "Ο 24χρονος πολιορκείται από ομάδες της Bundesliga και θέλει να δει από κοντά τα πάντα πριν πάρει την τελική του απόφαση, καθὼς Παναθηναϊκός και...",
-      "url": "https://www.sdna.gr/mpasket/1500439_oyasingkton-oyizarnts-san-antonio-spers",
-      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2027-01/sas_vs_was_game_recap_010127_thumbnail%5B1%5D.png?itok=OMnkyF3D",
-      "publishedAt": "2027-01-01T21:55:00.000Z"
     },
     {
       "id": "745a73addb643ce8",
@@ -102,24 +84,6 @@
       "url": "https://monobala.gr/panathinaikos-ekei-xechorizei-kai-echei-apo-kato-ton-olybiako/",
       "imageUrl": "https://monobala.gr/wp-content/uploads/2026/12/5488813.jpg",
       "publishedAt": "2027-01-01T21:25:39.000Z"
-    },
-    {
-      "id": "e043bb2c3455a519",
-      "sourceId": "sdna",
-      "title": "Η «δίψα» φαίνεται στη διάθεση",
-      "summary": "Ο Παναθηναϊκός είναι η καλύτερη ομάδα του πρωταθλήματος, με το ποιοτικότερο και πληρέστερο ρόστερ, αλλά συγχρόνως και αυτή με τη μεγαλύτερη διάθεση...",
-      "url": "https://www.sdna.gr/podosfairo/1501946_i-dipsa-fainetai-sti-diathesi",
-      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2026-12/panatha3382_0.jpg?itok=hDmF3t4O",
-      "publishedAt": "2027-01-01T21:16:13.000Z"
-    },
-    {
-      "id": "cf5ec6c0b3d17077",
-      "sourceId": "sdna",
-      "title": "Γι' αυτό αγόρασε πανάκριβα τον Εμπεμπά ο Παναθηναϊκός: «Τι παραπάνω κάνει από εξτρέμ»",
-      "summary": "Ο 24χρονος δεξιοπόδαρος εξτρέμ, που παίζει κυρίως αριστερά (με ανάποδο πόδι, όπως ο Αντίνο) αλλά μπορεί να τα καταφέρει μια χαρά και δεξιά,...",
-      "url": "https://www.sdna.gr/podosfairo/1501968_gi-ayto-agorase-panakriba-ton-empempa-o-panathinaikos-ti-parapano-kanei-apo",
-      "imageUrl": "https://www.sdna.gr/sites/default/files/styles/default/public/2027-01/nebasse.png?itok=F98_H-u4",
-      "publishedAt": "2027-01-01T20:50:15.000Z"
     },
     {
       "id": "0839cf3e08cfeb1e",
